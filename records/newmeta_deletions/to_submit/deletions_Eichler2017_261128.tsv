@@ -1,0 +1,38 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_00100407	Gustatory PN 2 (L1EM:13789482)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00100408	MBON-e1 (L1EM:14082322)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron e1
+VFB_00100457	CN-59 (L1EM:16223537)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron c1
+VFB_00100229	Gustatory PN 4 (L1EM:4393049)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00100214	Multiglomerular PN 6 (L1EM:4152020)	is_a	FBbt_00007392	projection neuron	larval multiglomerular antennal lobe projection neuron
+VFB_00100215	Thermo PN 4 (L1EM:4154421)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron
+VFB_00100419	MBON-f1 (L1EM:15253921)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron f1
+VFB_00100381	Multiglomerular PN 5 (L1EM:10160250)	is_a	FBbt_00007392	projection neuron	larval multiglomerular antennal lobe projection neuron
+VFB_00100420	MBON-n1 (L1EM:15398730)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron n1
+VFB_00100509	MBON-b1 (L1EM:17147698)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron b1
+VFB_00100502	CN-60 (L1EM:16868923)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron o1
+VFB_00100500	MBON-k1 (L1EM:16846805)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron k1
+VFB_00100422	MBON-j1 (L1EM:15421363)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron j1
+VFB_00100506	CN-60 (L1EM:17013073)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron o1
+VFB_00100520	Gustatory PN 1 (L1EM:17884299)	is_a	FBbt_00047946	gustatory projection neuron	larval external gustatory projection neuron
+VFB_00100521	MBON-k1 (L1EM:18028397)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron k1
+VFB_00100391	Gustatory PN 1 (L1EM:11333054)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron
+VFB_00100400	Gustatory PN 3 (L1EM:12156009)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron
+VFB_00100390	Gustatory PN 4 (L1EM:11067379)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00100353	MBON-e1 (L1EM:7840791)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron e1
+VFB_00100368	Thermo PN 3 (L1EM:9747710)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron
+VFB_00100272	Unknown PN 2 (L1EM:8012953)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron
+VFB_00100277	MBON-b1 (L1EM:8094859)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron b1
+VFB_00100255	MBON-f1 (L1EM:4598109)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron f1
+VFB_00100260	Gustatory PN 3 (L1EM:7020344)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron
+VFB_00100247	MBON-e2 (L1EM:8297018)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron e2
+VFB_00100258	MBON-n1 (L1EM:6703240)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron n1
+VFB_00100245	MBON-e2 (L1EM:8922644)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron e2
+VFB_00100195	Multiglomerular PN 5 (L1EM:3450751)	is_a	FBbt_00007392	projection neuron	larval multiglomerular antennal lobe projection neuron
+VFB_00100199	Thermo PN 3 (L1EM:3991518)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron
+VFB_00100203	Thermo PN 4 (L1EM:3690921)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron
+VFB_00100204	Gustatory PN 2 (L1EM:3709977)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00100205	Thermo PN 5 (L1EM:3756659)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron
+VFB_00100211	Thermo PN 7 (L1EM:4108016)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron
+VFB_00100285	Unknown PN 2 (L1EM:8254894)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron
+VFB_00100327	MBON-d3 (L1EM:9074101)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron d3
+VFB_00100328	MBON-d3 (L1EM:9109799)	is_a	FBbt_00100227	mushroom body extrinsic neuron	larval mushroom body output neuron d3

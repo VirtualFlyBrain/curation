@@ -1,0 +1,12 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_00101152	Uniglomerular t5-mlALT VP4 vPN#R1 (FAFB:1149173)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP4 vPN
+VFB_00101150	Uniglomerular dALT VP1d il2PN#R1 (FAFB:192423)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1d il2PN
+VFB_00101151	Uniglomerular dALT VP1d il2PN#L1 (FAFB:203504)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1d il2PN
+VFB_00101268	KC#288-ab (FAFB:205947)	is_a	FBbt_00110930	alpha/beta surface Kenyon cell	alpha/beta surface/core Kenyon cell
+VFB_00101153	Multiglomerular mALT lPN#R4 (FAFB:37212)	is_a	FBbt_00007441	adult multiglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1d++ lPN 1
+VFB_00101154	Multiglomerular mALT lPN#R9 (FAFB:37235)	is_a	FBbt_00007441	adult multiglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1d++ lPN 1
+VFB_00101148	Uniglomerular mALT VC5 adPN#R1 (FAFB:39254)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VM6 adPN
+VFB_00101269	KC#313-ab (FAFB:424379)	is_a	FBbt_00110930	alpha/beta surface Kenyon cell	alpha/beta surface/core Kenyon cell
+VFB_00101270	KC#547-ab (FAFB:515387)	is_a	FBbt_00110930	alpha/beta surface Kenyon cell	alpha/beta surface/core Kenyon cell
+VFB_00101159	Multiglomerular mALT lPN#R2 (FAFB:57426)	is_a	FBbt_00007441	adult multiglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1d++ lPN 1
+VFB_00101160	Biglomerular VP1m + VP5 mALT ilPN bilateral#R1 (FAFB:57503)	is_a	FBbt_00007441	adult multiglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1m+VP5 ilPN

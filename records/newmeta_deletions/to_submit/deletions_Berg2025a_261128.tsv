@@ -1,0 +1,1404 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_jrmc3gim	AN07B110_L (MaleCNS:158477)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN07B110 neuron
+VFB_jrmc3hao	AN27X021_L (MaleCNS:14826)	is_a	FBbt_00048301	adult ascending neuron	adult ANXXX433 neuron
+VFB_jrmc3ham	AN27X020_L (MaleCNS:514413)	is_a	FBbt_00048301	adult ascending neuron	adult ANXXX433 neuron
+VFB_jrmc3gio	AN07B110_R (MaleCNS:186220)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN07B110 neuron
+VFB_jrmc3haq	AN27X022_L (MaleCNS:23301)	is_a	FBbt_00048301	adult ascending neuron	adult ANXXX433 neuron
+VFB_jrmc3hap	AN27X021_R (MaleCNS:12597)	is_a	FBbt_00048301	adult ascending neuron	adult ANXXX433 neuron
+VFB_jrmc3han	AN27X020_R (MaleCNS:515679)	is_a	FBbt_00048301	adult ascending neuron	adult ANXXX433 neuron
+VFB_jrmc3gin	AN07B110_L (MaleCNS:183307)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN07B110 neuron
+VFB_jrmc3gcf	AN06B090_R (MaleCNS:518123)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B031 neuron
+VFB_jrmc3g51	AN05B023b_L (MaleCNS:200336)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3gcg	AN06B090_L (MaleCNS:18572)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B031 neuron
+VFB_jrmc3gik	AN07B106_R (MaleCNS:21662)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult fruitless dPr-b neuron
+VFB_jrmc3g55	AN05B023d_R (MaleCNS:520195)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3gts	AN09B060(22518)_L (MaleCNS:26090)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN09B060 neuron
+VFB_jrmc3g1p	AN01A089_R (MaleCNS:10775)	is_a	FBbt_00048301	adult ascending neuron	Notch ON hemilineage neuron|adult AN01A055 neuron
+VFB_jrmc3gto	AN09B059_R (MaleCNS:21764)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN09B059 neuron
+VFB_jrmc3g4z	AN05B023a_L (MaleCNS:59387)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3g50	AN05B023a_R (MaleCNS:46466)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3g53	AN05B023c_R (MaleCNS:18696)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3gcc	AN06B088_L (MaleCNS:28131)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B015 neuron
+VFB_jrmc3gil	AN07B106_L (MaleCNS:20216)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult fruitless dPr-b neuron
+VFB_jrmc3har	AN27X022_R (MaleCNS:14579)	is_a	FBbt_00048301	adult ascending neuron	adult ANXXX433 neuron
+VFB_jrmc3g8w	AN05B107_L (MaleCNS:38007)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN05B094 neuron
+VFB_jrmc3gtq	AN09B060(22518)_R (MaleCNS:22518)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN09B060 neuron
+VFB_jrmc3gcb	AN06B088_R (MaleCNS:31567)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B015 neuron
+VFB_jrmc3gtp	AN09B060(20328)_R (MaleCNS:20898)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN09B060 neuron
+VFB_jrmc3g8a	AN05B102a_L (MaleCNS:11431)	is_a	FBbt_20007772	adult AN05B102 neuron	Notch OFF hemilineage neuron|adult pheromone projection neuron 1
+VFB_jrmc3giq	AN07B110_R (MaleCNS:201119)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN07B110 neuron
+VFB_jrmc3gip	AN07B110_L (MaleCNS:200512)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN07B110 neuron
+VFB_jrmc3gir	AN07B110_R (MaleCNS:212347)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN07B110 neuron
+VFB_jrmc3gce	AN06B089_L (MaleCNS:22210)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B023 neuron
+VFB_jrmc3g8x	AN05B107_R (MaleCNS:42428)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN05B094 neuron
+VFB_jrmc3g1o	AN01A089_L (MaleCNS:11014)	is_a	FBbt_00048301	adult ascending neuron	Notch ON hemilineage neuron|adult AN01A055 neuron
+VFB_jrmc3gcd	AN06B089_R (MaleCNS:801204)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B023 neuron
+VFB_jrmc3g52	AN05B023b_R (MaleCNS:801269)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3g56	AN05B023d_L (MaleCNS:17492)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3gtr	AN09B060(20328)_L (MaleCNS:20328)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN09B060 neuron
+VFB_jrmc3gtn	AN09B059_L (MaleCNS:20842)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN09B059 neuron
+VFB_jrmc3g8b	AN05B102a_R (MaleCNS:12286)	is_a	FBbt_20007772	adult AN05B102 neuron	Notch OFF hemilineage neuron|adult pheromone projection neuron 1
+VFB_jrmc3g54	AN05B023c_L (MaleCNS:18430)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron
+VFB_jrmc3bf7	CB4130_L (MaleCNS:122277)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bf8	CB4130_L (MaleCNS:147084)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bf9	CB4130_L (MaleCNS:148988)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bfa	CB4130_L (MaleCNS:158678)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bfg	CB4130_L (MaleCNS:543434)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bnm	CB4241_L (MaleCNS:120260)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4241 neuron
+VFB_jrmc3bko	CB4193_L (MaleCNS:71599)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4193 neuron
+VFB_jrmc3bfb	CB4130_R (MaleCNS:77200)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bfc	CB4130_R (MaleCNS:82831)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bfd	CB4130_R (MaleCNS:131032)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bfe	CB4130_R (MaleCNS:151970)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bff	CB4130_R (MaleCNS:154308)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bnl	CB4241_R (MaleCNS:27328)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4241 neuron
+VFB_jrmc3bkp	CB4193_L (MaleCNS:127852)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4193 neuron
+VFB_jrmc2taf	GNG001_M (MaleCNS:10553)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 001
+VFB_jrmc2tp0	GNG269_L (MaleCNS:38405)	is_a	FBbt_20005319	adult CB1703 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp0	GNG269_L (MaleCNS:38405)	is_a	FBbt_20004721	adult CB1039 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp1	GNG269_L (MaleCNS:38720)	is_a	FBbt_20004721	adult CB1039 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp1	GNG269_L (MaleCNS:38720)	is_a	FBbt_20005319	adult CB1703 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp2	GNG269_R (MaleCNS:38844)	is_a	FBbt_20005319	adult CB1703 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp2	GNG269_R (MaleCNS:38844)	is_a	FBbt_20004721	adult CB1039 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp3	GNG269_R (MaleCNS:44660)	is_a	FBbt_20004721	adult CB1039 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp4	GNG269_R (MaleCNS:45373)	is_a	FBbt_20005319	adult CB1703 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp5	GNG269_L (MaleCNS:50574)	is_a	FBbt_20005319	adult CB1703 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp5	GNG269_L (MaleCNS:50574)	is_a	FBbt_20004721	adult CB1039 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp6	GNG269_R (MaleCNS:71279)	is_a	FBbt_20005319	adult CB1703 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp6	GNG269_R (MaleCNS:71279)	is_a	FBbt_20004721	adult CB1039 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc2tp7	GNG269_L (MaleCNS:75745)	is_a	FBbt_20004721	adult CB1039 neuron	adult gnathal ganglion neuron 269
+VFB_jrmc3bfh	CB4130_L (MaleCNS:116846)	is_a	FBbt_20002673	adult superior lateral protocerebrum neuron 279	adult CB4130 neuron
+VFB_jrmc3bkq	CB4193_R (MaleCNS:45945)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4193 neuron
+VFB_jrmc3bkr	CB4193_R (MaleCNS:79373)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4193 neuron
+VFB_jrmc1b0b	SAD116_L (MaleCNS:25621)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult saddle neuron 116
+VFB_jrmc1b0c	SAD116_R (MaleCNS:31546)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult saddle neuron 116
+VFB_jrmc00p9	WED202_R (MaleCNS:17872)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult wedge neuron 202
+VFB_jrmc1b0d	SAD116_L (MaleCNS:522353)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult saddle neuron 116
+VFB_jrmc1k1i	PS330_R (MaleCNS:23551)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc3ayz	CB3953_R (MaleCNS:42257)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc1k0s	PS323_R (MaleCNS:43185)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc3az0	CB3953_R (MaleCNS:67577)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc1k1g	PS329_R (MaleCNS:515236)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc1k0t	PS323_R (MaleCNS:541808)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc1k1h	PS329_L (MaleCNS:38919)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc1k1j	PS330_L (MaleCNS:57390)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc3az1	CB3953_L (MaleCNS:61899)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc3az2	CB3953_L (MaleCNS:513938)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc1k0u	PS323_L (MaleCNS:580414)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc1b0e	SAD116_R (MaleCNS:20504)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult saddle neuron 116
+VFB_jrmc3az7	CB3959_L (MaleCNS:58091)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DPLl2 anterior hemilineage neuron|adult CB3959 neuron
+VFB_jrmc3az8	CB3959_L (MaleCNS:532642)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DPLl2 anterior hemilineage neuron|adult CB3959 neuron
+VFB_jrmc3ay4	CB3900_R (MaleCNS:67210)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3900 neuron
+VFB_jrmc3ayc	CB3908_R (MaleCNS:94811)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3908 neuron
+VFB_jrmc3az9	CB3959_R (MaleCNS:40935)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DPLl2 anterior hemilineage neuron|adult CB3959 neuron
+VFB_jrmc3ayr	CB3932_L (MaleCNS:50690)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3932 neuron
+VFB_jrmc3az3	CB3953_R (MaleCNS:542885)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc3ayd	CB3908_L (MaleCNS:20961)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3908 neuron
+VFB_jrmc3az4	CB3953_L (MaleCNS:130287)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc3bgx	CB4141_R (MaleCNS:31723)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc3bgy	CB4141_R (MaleCNS:172430)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc3az5	CB3953_R (MaleCNS:42371)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc3ays	CB3932_L (MaleCNS:529633)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3932 neuron
+VFB_jrmc2tuj	GNG343_R (MaleCNS:16815)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 343
+VFB_jrmc3ayt	CB3932_R (MaleCNS:76475)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3932 neuron
+VFB_jrmc3bx0	CL090_d_R (MaleCNS:17338)	is_a	FBbt_20000795	adult clamp neuron 090	BLAvm medial hemilineage neuron|adult CB3931 neuron
+VFB_jrmc3ayp	CB3931_R (MaleCNS:35201)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3931 neuron
+VFB_jrmc1bec	SCL002m_R (MaleCNS:41121)	is_a	FBbt_00111164	adult fruitless pMP1 neuron	adult doublesex pCd-1 (male) neuron
+VFB_jrmc3aza	CB3959_R (MaleCNS:47662)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DPLl2 anterior hemilineage neuron|adult CB3959 neuron
+VFB_jrmc3ay5	CB3900_R (MaleCNS:46801)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3900 neuron
+VFB_jrmc2tt2	GNG327_L (MaleCNS:14409)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 327
+VFB_jrmc2tt3	GNG327_R (MaleCNS:516918)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 327
+VFB_jrmc3azd	CB3977_R (MaleCNS:17407)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3977 neuron
+VFB_jrmc2tow	GNG267_L (MaleCNS:25016)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch OFF hemilineage neuron|adult gnathal ganglion neuron 267
+VFB_jrmc2tox	GNG267_R (MaleCNS:28707)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch OFF hemilineage neuron|adult gnathal ganglion neuron 267
+VFB_jrmc3aze	CB3977_L (MaleCNS:78420)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3977 neuron
+VFB_jrmc3ayu	CB3932_R (MaleCNS:72870)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3932 neuron
+VFB_jrmc00qc	WEDPN14_R (MaleCNS:33365)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrmc2tag	GNG002_M (MaleCNS:10673)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 002
+VFB_jrmc3azi	CB3992_R (MaleCNS:160116)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl1 Notch ON hemilineage neuron|adult CB3992 neuron
+VFB_jrmc00pa	WED202_L (MaleCNS:17536)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult wedge neuron 202
+VFB_jrmc00qe	WEDPN14_L (MaleCNS:530346)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrmc1kl7	PVLP209m_L (MaleCNS:29390)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc00qd	WEDPN14_R (MaleCNS:45404)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrmc1kl9	PVLP209m_R (MaleCNS:33821)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc1kla	PVLP209m_R (MaleCNS:512391)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc2tum	GNG345_L (MaleCNS:22950)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 345
+VFB_jrmc2tun	GNG345_R (MaleCNS:529259)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 345
+VFB_jrmc3azf	CB3977_L (MaleCNS:16919)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3977 neuron
+VFB_jrmc1kl8	PVLP209m_L (MaleCNS:519881)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3g12	AMMC037_R (MaleCNS:524656)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult antennal mechanosensory and motor center neuron 037
+VFB_jrmc1klw	PVLP213m_R (MaleCNS:525421)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc1k0v	PS323_L (MaleCNS:60039)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4068 neuron
+VFB_jrmc02up	mAL4D_R (MaleCNS:121067)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02vh	mAL5B_R (MaleCNS:140519)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc1klb	PVLP209m_R (MaleCNS:30107)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3bgz	CB4141_R (MaleCNS:551216)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc3j7p	AVLP606(hb1822659562)_M (MaleCNS:10287)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult anterior ventrolateral protocerebrum neuron 606
+VFB_jrmc00ob	WED185(hb2126870445)_M (MaleCNS:10684)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult wedge neuron 185
+VFB_jrmc3aye	CB3908_R (MaleCNS:23445)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3908 neuron
+VFB_jrmc02v7	mAL4I_R (MaleCNS:12487)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02ug	mAL4A_R (MaleCNS:37347)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02uh	mAL4A_R (MaleCNS:128802)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3az6	CB3953_L (MaleCNS:118673)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3953 neuron
+VFB_jrmc00qh	WEDPN14_L (MaleCNS:375366)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrmc00qf	WEDPN14_L (MaleCNS:513485)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrmc1klc	PVLP209m_L (MaleCNS:38471)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc02uj	mAL4A_L (MaleCNS:49157)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02vr	mALB3_L (MaleCNS:12489)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc1azr	SAD109_M (MaleCNS:11391)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult saddle neuron 109
+VFB_jrmc2ueo	GNG601_L (MaleCNS:27176)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 601
+VFB_jrmc3b8r	CB4103_R (MaleCNS:63500)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc3b8s	CB4103_R (MaleCNS:95815)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc3ay1	CB3895_L (MaleCNS:30900)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl2 Notch OFF hemilineage neuron|adult CB3895 neuron
+VFB_jrmc02vi	mAL5B_L (MaleCNS:579728)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2tuo	GNG345_R (MaleCNS:19386)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 345
+VFB_jrmc1azb	SAD101_M (MaleCNS:22092)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult saddle neuron 101
+VFB_jrmc02us	mAL4E_L (MaleCNS:66976)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02ut	mAL4E_L (MaleCNS:82037)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3ay6	CB3900_L (MaleCNS:537750)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3900 neuron
+VFB_jrmc2ueq	GNG602_R (MaleCNS:18069)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 602
+VFB_jrmc1azc	SAD101_M (MaleCNS:23165)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult saddle neuron 101
+VFB_jrmc3j7o	AVLP605_M (MaleCNS:15831)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult anterior ventrolateral protocerebrum neuron 605
+VFB_jrmc2tuk	GNG343_L (MaleCNS:16168)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 343
+VFB_jrmc1klx	PVLP213m_L (MaleCNS:47846)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc1kly	PVLP213m_L (MaleCNS:65270)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3fuc	ALBN1_L (MaleCNS:521586)	is_a	FBbt_00007390	adult antennal lobe local neuron	adult ALBN1 neuron
+VFB_jrmc3j79	AVLP597_R (MaleCNS:10646)	is_a	FBbt_00052046	adult interneuron	adult anterior ventrolateral protocerebrum neuron 597
+VFB_jrmc3bh0	CB4141_R (MaleCNS:41421)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc02v1	mAL4G_R (MaleCNS:84320)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3axz	CB3879_R (MaleCNS:19864)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BAlp2 anterior hemilineage neuron|adult CB3879 neuron
+VFB_jrmc02ur	mAL4E_R (MaleCNS:26633)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02uv	mAL4F_R (MaleCNS:111854)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3ayq	CB3931_L (MaleCNS:532567)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3931 neuron
+VFB_jrmc02v9	mAL4I_L (MaleCNS:50444)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02ui	mAL4A_L (MaleCNS:55305)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3axn	CB3870_L (MaleCNS:20061)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3870 neuron
+VFB_jrmc1kll	PVLP210m_L (MaleCNS:18800)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc2tan	GNG009_M (MaleCNS:25021)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 009
+VFB_jrmc2tqx	GNG299_M (MaleCNS:11377)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 299|primary neuron
+VFB_jrmc2taj	GNG005_M (MaleCNS:27975)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 005
+VFB_jrmc3bi9	CB4159_R (MaleCNS:715312637)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4159 neuron
+VFB_jrmc3g11	AMMC037_L (MaleCNS:14983)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult antennal mechanosensory and motor center neuron 037
+VFB_jrmc3bh3	CB4141_L (MaleCNS:204914)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc00qg	WEDPN14_R (MaleCNS:82712)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrmc02v2	mAL4G_L (MaleCNS:96267)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3azg	CB3977_R (MaleCNS:16507)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3977 neuron
+VFB_jrmc02ve	mAL5A2_L (MaleCNS:68658)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc1bng	SIP109m_R (MaleCNS:518889)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc1bnf	SIP109m_L (MaleCNS:17604)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc02v0	mAL4F_R (MaleCNS:533765)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3b8t	CB4103_R (MaleCNS:513690)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc3ayb	CB3907_R (MaleCNS:48610)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3907 neuron
+VFB_jrmc1klz	PVLP213m_R (MaleCNS:15374)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3b98	CB4105_L (MaleCNS:22214)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc02v3	mAL4G_R (MaleCNS:194044)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02vp	mALB2_R (MaleCNS:10615)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc0024	VP1l+_lvPN_R (MaleCNS:21725)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc2tam	GNG008_M (MaleCNS:13843)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 008
+VFB_jrmc02w1	mALD3_R (MaleCNS:520119)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2tut	GNG349_M (MaleCNS:26018)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 349
+VFB_jrmc3axt	CB3873_R (MaleCNS:495287)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3873 neuron
+VFB_jrmc3b9d	CB4105_R (MaleCNS:16289)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc02vf	mAL5A2_R (MaleCNS:515956)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02vj	mAL6_R (MaleCNS:516739)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3azm	CB3992_R (MaleCNS:145613)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl1 Notch ON hemilineage neuron|adult CB3992 neuron
+VFB_jrmc02vv	mALB4_L (MaleCNS:18039)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2tue	GNG340_M (MaleCNS:17063)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 340
+VFB_jrmc2ujb	GNG658_R (MaleCNS:22225)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 658
+VFB_jrmc2tal	GNG007_M (MaleCNS:12580)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 007
+VFB_jrmc02vk	mAL6_L (MaleCNS:12445)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3axs	CB3873_R (MaleCNS:59401)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3873 neuron
+VFB_jrmc0020	VP1l+_lvPN_L (MaleCNS:36279)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc0021	VP1l+_lvPN_L (MaleCNS:230110)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc02uu	mAL4E_R (MaleCNS:54825)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc1bnb	SIP108m_R (MaleCNS:17349)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc1bnd	SIP108m_L (MaleCNS:15777)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc2tuh	GNG342_R (MaleCNS:15365)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 342
+VFB_jrmc3ayg	CB3908_L (MaleCNS:525351)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3908 neuron
+VFB_jrmc3ayo	CB3930_R (MaleCNS:23920)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3930 neuron
+VFB_jrmc02w3	mALD4_R (MaleCNS:13007)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3axu	CB3873_L (MaleCNS:139913)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3873 neuron
+VFB_jrmc1bna	SIP108m_L (MaleCNS:13160)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc2ujc	GNG658_L (MaleCNS:20702)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 658
+VFB_jrmc2uep	GNG601_R (MaleCNS:16451)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 601
+VFB_jrmc3fub	ALBN1_R (MaleCNS:11123)	is_a	FBbt_00007390	adult antennal lobe local neuron	adult ALBN1 neuron
+VFB_jrmc3axp	CB3870_R (MaleCNS:516871)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3870 neuron
+VFB_jrmc3bob	CB4245_R (MaleCNS:29179)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp1 posterior hemilineage neuron|adult CB4245 neuron
+VFB_jrmc3b96	CB4105_L (MaleCNS:516974)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc21wu	LHCENT10_R (MaleCNS:11682)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
+VFB_jrmc3b97	CB4105_R (MaleCNS:87953)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc2ues	GNG603_R (MaleCNS:920231)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 603
+VFB_jrmc02vt	mALB3_R (MaleCNS:519318)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02va	mAL4I_R (MaleCNS:123858)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3b8y	CB4103_L (MaleCNS:39397)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc3ay7	CB3900_L (MaleCNS:58316)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3900 neuron
+VFB_jrmc2tai	GNG004_M (MaleCNS:10855)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 004
+VFB_jrmc2tul	GNG344_M (MaleCNS:12720)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 344
+VFB_jrmc2uk7	GNG671_M (MaleCNS:10490)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch OFF hemilineage neuron|adult gnathal ganglion neuron 671|primary neuron
+VFB_jrmc3j7a	AVLP597_L (MaleCNS:10094)	is_a	FBbt_00052046	adult interneuron	adult anterior ventrolateral protocerebrum neuron 597
+VFB_jrmc3b8u	CB4103_R (MaleCNS:97973)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc02vy	mALB5_R (MaleCNS:529069)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02vl	mAL6_R (MaleCNS:514605)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02uk	mAL4B_L (MaleCNS:520087)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3ayn	CB3930_L (MaleCNS:76548)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3930 neuron
+VFB_jrmc0030	VP3+_l2PN_L (MaleCNS:13571)	is_a	FBbt_00049910	adult multiglomerular antennal lobe projection neuron l2PN	BAlc Notch OFF hemilineage neuron|adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrmc1kld	PVLP209m_R (MaleCNS:77876)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3azk	CB3992_L (MaleCNS:126923)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl1 Notch ON hemilineage neuron|adult CB3992 neuron
+VFB_jrmc02uz	mAL4F_L (MaleCNS:138107)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02vn	mALB1_L (MaleCNS:11741)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3ay0	CB3879_L (MaleCNS:523560)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BAlp2 anterior hemilineage neuron|adult CB3879 neuron
+VFB_jrmc3azn	CB3992_L (MaleCNS:158782)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl1 Notch ON hemilineage neuron|adult CB3992 neuron
+VFB_jrmc2udk	GNG587_R (MaleCNS:305537)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB0039 neuron
+VFB_jrmc0033	VP3+_l2PN_R (MaleCNS:17319)	is_a	FBbt_00049910	adult multiglomerular antennal lobe projection neuron l2PN	BAlc Notch OFF hemilineage neuron|adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrmc02vw	mALB4_R (MaleCNS:11559)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3axq	CB3870_R (MaleCNS:27837)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3870 neuron
+VFB_jrmc2tur	GNG347_M (MaleCNS:15775)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 347|primary neuron
+VFB_jrmc2uet	GNG603_L (MaleCNS:112937)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 603
+VFB_jrmc0032	VP3+_l2PN_R (MaleCNS:555966)	is_a	FBbt_00049910	adult multiglomerular antennal lobe projection neuron l2PN	BAlc Notch OFF hemilineage neuron|adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrmc3bia	CB4159_L (MaleCNS:520205)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4159 neuron
+VFB_jrmc2tqw	GNG298_M (MaleCNS:520816)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 298
+VFB_jrmc3azl	CB3992_L (MaleCNS:123616)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl1 Notch ON hemilineage neuron|adult CB3992 neuron
+VFB_jrmc02vq	mALB2_L (MaleCNS:12636)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3azj	CB3992_R (MaleCNS:165864)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl1 Notch ON hemilineage neuron|adult CB3992 neuron
+VFB_jrmc3b99	CB4105_L (MaleCNS:23721)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc02v4	mAL4G_L (MaleCNS:42786)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3ayf	CB3908_L (MaleCNS:25324)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3908 neuron
+VFB_jrmc3fzr	AMMC027_R (MaleCNS:515027)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult antennal mechanosensory and motor center neuron 027
+VFB_jrmc3ja7	AVLP718m_L (MaleCNS:18186)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3ayi	CB3909_R (MaleCNS:27795)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp2 posterior hemilineage neuron|adult fruitless aIP-g (male) neuron
+VFB_jrmc3j7l	AVLP603_M (MaleCNS:520753)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult anterior ventrolateral protocerebrum neuron 603
+VFB_jrmc0034	VP3+_l2PN_L (MaleCNS:14666)	is_a	FBbt_00049910	adult multiglomerular antennal lobe projection neuron l2PN	BAlc Notch OFF hemilineage neuron|adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrmc001y	VP1l+_lvPN_R (MaleCNS:43183)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc2tao	GNG009_M (MaleCNS:32169)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 009
+VFB_jrmc02uw	mAL4F_R (MaleCNS:137425)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc001w	VP1l+_lvPN_R (MaleCNS:40182)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc2tqv	GNG297_M (MaleCNS:32102)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 297
+VFB_jrmc3ayj	CB3909_L (MaleCNS:28899)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp2 posterior hemilineage neuron|adult fruitless aIP-g (male) neuron
+VFB_jrmc1klm	PVLP210m_R (MaleCNS:20836)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3axo	CB3870_L (MaleCNS:61840)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3870 neuron
+VFB_jrmc1klg	PVLP209m_R (MaleCNS:25395)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3bh1	CB4141_L (MaleCNS:89887)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc02v8	mAL4I_L (MaleCNS:62778)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2tsr	GNG323(hb487286529,hb517242832)_M (MaleCNS:10695)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch OFF hemilineage neuron|adult gnathal ganglion neuron 323|primary neuron
+VFB_jrmc0031	VP3+_l2PN_L (MaleCNS:524990)	is_a	FBbt_00049910	adult multiglomerular antennal lobe projection neuron l2PN	BAlc Notch OFF hemilineage neuron|adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrmc1kkh	PVLP204m_R (MaleCNS:22778)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3ay9	CB3906_R (MaleCNS:26938)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3906 neuron
+VFB_jrmc21wt	LHCENT10_L (MaleCNS:11042)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
+VFB_jrmc0035	VP3+_l2PN_R (MaleCNS:555967)	is_a	FBbt_00049910	adult multiglomerular antennal lobe projection neuron l2PN	BAlc Notch OFF hemilineage neuron|adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrmc1j76	PRW004(hb1140012085)_M (MaleCNS:555259)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch OFF hemilineage neuron|adult prow neuron 004|primary neuron
+VFB_jrmc0023	VP1l+_lvPN_L (MaleCNS:50981)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc02ul	mAL4B_R (MaleCNS:58517)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc1kli	PVLP209m_L (MaleCNS:20713)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc2388	LN60_R (MaleCNS:12511)	is_a	FBbt_00007390	adult antennal lobe local neuron	BAlc Notch ON hemilineage neuron|adult LN60 neuron
+VFB_jrmc02v6	mAL4H_R (MaleCNS:16565)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3b8v	CB4103_L (MaleCNS:44076)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc3ayk	CB3910_L (MaleCNS:29197)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp2 posterior hemilineage neuron|adult fruitless aIP-g (male) neuron
+VFB_jrmc3boc	CB4245_L (MaleCNS:127314)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp1 posterior hemilineage neuron|adult CB4245 neuron
+VFB_jrmc2tuq	GNG346_M (MaleCNS:57975)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 346
+VFB_jrmc3fzs	AMMC027_R (MaleCNS:529975)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult antennal mechanosensory and motor center neuron 027
+VFB_jrmc02vb	mAL5A1_R (MaleCNS:532677)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2tak	GNG006_M (MaleCNS:11711)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult gnathal ganglion neuron 006
+VFB_jrmc3j9w	AVLP715m_R (MaleCNS:19013)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3fzq	AMMC027_L (MaleCNS:26126)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult antennal mechanosensory and motor center neuron 027
+VFB_jrmc001z	VP1l+_lvPN_R (MaleCNS:47728)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc2tu7	GNG337_M (MaleCNS:16127)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 337
+VFB_jrmc3bh4	CB4141_L (MaleCNS:97513)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc1bnh	SIP109m_R (MaleCNS:16906)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc02vx	mALB5_L (MaleCNS:534420)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2385	LN60_R (MaleCNS:12541)	is_a	FBbt_00007390	adult antennal lobe local neuron	BAlc Notch ON hemilineage neuron|adult LN60 neuron
+VFB_jrmc2uer	GNG602_L (MaleCNS:22006)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 602
+VFB_jrmc3ayl	CB3910_L (MaleCNS:29039)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp2 posterior hemilineage neuron|adult fruitless aIP-g (male) neuron
+VFB_jrmc02um	mAL4B_R (MaleCNS:514416)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02uo	mAL4C_L (MaleCNS:27486)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02v5	mAL4H_L (MaleCNS:31757)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc1klh	PVLP209m_L (MaleCNS:36963)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc02vg	mAL5A2_L (MaleCNS:68836)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3b9c	CB4105_R (MaleCNS:49679)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc0022	VP1l+_lvPN_L (MaleCNS:116859)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc21wr	LHCENT10_R (MaleCNS:12003)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
+VFB_jrmc2386	LN60_L (MaleCNS:521438)	is_a	FBbt_00007390	adult antennal lobe local neuron	BAlc Notch ON hemilineage neuron|adult LN60 neuron
+VFB_jrmc3bod	CB4245_L (MaleCNS:78847)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp1 posterior hemilineage neuron|adult CB4245 neuron
+VFB_jrmc2tup	GNG345_L (MaleCNS:73217)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 345
+VFB_jrmc02uy	mAL4F_L (MaleCNS:135681)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3b8z	CB4103_L (MaleCNS:514432)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc3b9a	CB4105_R (MaleCNS:15246)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc3ay2	CB3895_L (MaleCNS:111206)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl2 Notch OFF hemilineage neuron|adult CB3895 neuron
+VFB_jrmc3ay3	CB3895_R (MaleCNS:81265)	is_a	FBbt_00059245	adult central brain intrinsic neuron	DALcl2 Notch OFF hemilineage neuron|adult CB3895 neuron
+VFB_jrmc3ay8	CB3906_L (MaleCNS:20469)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3906 neuron
+VFB_jrmc02vd	mAL5A2_R (MaleCNS:515955)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02un	mAL4C_R (MaleCNS:27308)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2tus	GNG348_M (MaleCNS:33384)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 348
+VFB_jrmc02vm	mAL6_L (MaleCNS:18921)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3b8x	CB4103_L (MaleCNS:69537)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc02w2	mALD3_L (MaleCNS:11701)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02vc	mAL5A1_L (MaleCNS:80239)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3aya	CB3907_L (MaleCNS:91134)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3907 neuron
+VFB_jrmc3aym	CB3910_R (MaleCNS:26534)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLVp2 posterior hemilineage neuron|adult fruitless aIP-g (male) neuron
+VFB_jrmc02uq	mAL4D_L (MaleCNS:130455)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3bh2	CB4141_L (MaleCNS:154392)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4141 neuron
+VFB_jrmc02w4	mALD4_L (MaleCNS:11166)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3j7q	AVLP607_M (MaleCNS:14606)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult anterior ventrolateral protocerebrum neuron 607
+VFB_jrmc3ayh	CB3908_R (MaleCNS:22777)	is_a	FBbt_00059245	adult central brain intrinsic neuron	BLAvm medial hemilineage neuron|adult CB3908 neuron
+VFB_jrmc3b90	CB4103_R (MaleCNS:52077)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc02ux	mAL4F_L (MaleCNS:146091)	is_a	FBbt_00016687	fruitless expressing neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc3axr	CB3873_L (MaleCNS:71209)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB3873 neuron
+VFB_jrmc3bx5	CL090_d_L (MaleCNS:36528)	is_a	FBbt_20000795	adult clamp neuron 090	BLAvm medial hemilineage neuron|adult CB3931 neuron
+VFB_jrmc02vo	mALB1_R (MaleCNS:33047)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2tui	GNG342_L (MaleCNS:14110)	is_a	FBbt_00059245	adult central brain intrinsic neuron	Notch ON hemilineage neuron|adult gnathal ganglion neuron 342
+VFB_jrmc1klk	PVLP210m_R (MaleCNS:19368)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc1kke	PVLP204m_L (MaleCNS:19649)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc21ws	LHCENT10_L (MaleCNS:11226)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
+VFB_jrmc1klj	PVLP209m_L (MaleCNS:520031)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc3j9v	AVLP715m_L (MaleCNS:46508)	is_a	FBbt_00047360	adult doublesex pC2l (male) neuron	adult fruitless pIP-e (male) neuron
+VFB_jrmc02vu	mALB3_R (MaleCNS:519317)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc2387	LN60_L (MaleCNS:521439)	is_a	FBbt_00007390	adult antennal lobe local neuron	BAlc Notch ON hemilineage neuron|adult LN60 neuron
+VFB_jrmc001x	VP1l+_lvPN_R (MaleCNS:41517)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrmc3b9b	CB4105_L (MaleCNS:86367)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4105 neuron
+VFB_jrmc3b8w	CB4103_L (MaleCNS:22892)	is_a	FBbt_00059245	adult central brain intrinsic neuron	adult CB4103 neuron
+VFB_jrmc02vs	mALB3_L (MaleCNS:30519)	is_a	FBbt_00052046	adult interneuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (male) lineage neuron
+VFB_jrmc02d1	aPhM1_L (MaleCNS:45882)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2d46	LB1c_L (MaleCNS:81741)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d3p	LB1a_R (MaleCNS:115666)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25h4	LB3d_R (MaleCNS:129171)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02d2	aPhM1_L (MaleCNS:137011)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2d3q	LB1a_L (MaleCNS:144334)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d3r	LB1a_L (MaleCNS:168492)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d47	LB1c_R (MaleCNS:208885)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d48	LB1c_L (MaleCNS:517255)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d49	LB1c_R (MaleCNS:522746)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d40	LB1b_R (MaleCNS:522752)	is_a	FBbt_00049613	bitter-sensing neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d4m	LB1d_R (MaleCNS:549024)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc3kg8	None (MaleCNS:104287023)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	labellar taste bristle chemosensory neuron
+VFB_jrmc25fj	LB2d_L (MaleCNS:285495498)	is_a	FBbt_00058249	adult gustatory receptor neuron	gustatory receptor neuron of the labellum
+VFB_jrmc2d4a	LB1c_R (MaleCNS:304136793)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25gh	LB3c_L (MaleCNS:349137284)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25h5	LB3d_R (MaleCNS:422510463)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25gi	LB3c_L (MaleCNS:475202322)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25fp	LB3a_L (MaleCNS:553738738)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc2d4b	LB1c_L (MaleCNS:772366874)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2zod	None (MaleCNS:942076)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25fo	LB3_L (MaleCNS:1026733570)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc02dj	aPhM1_L (MaleCNS:947811889)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2d4p	LB1d_R (MaleCNS:911389008)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25gg	LB3b_L (MaleCNS:766547228)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2d4q	LB1d_R (MaleCNS:602736959)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25g4	LB3a_R (MaleCNS:388541892)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc2zoc	None (MaleCNS:238356252)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25gf	LB3b_R (MaleCNS:213650853)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25hp	LB3d_R (MaleCNS:147619274)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02ds	aPhM2b_L (MaleCNS:370273)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25g1	LB3a_R (MaleCNS:374701)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc2d3v	LB1a_R (MaleCNS:375038)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc02dy	aPhM4_L (MaleCNS:420561)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02e1	aPhM5_R (MaleCNS:469858)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2ui3	GNG643_R (MaleCNS:512267)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2uht	GNG642_L (MaleCNS:512511)	is_a	FBbt_00051420	adult mechanosensory neuron	adult gnathal ganglion neuron 642
+VFB_jrmc25gp	LB3c_L (MaleCNS:512551)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25hk	LB3d_L (MaleCNS:512552)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc2ui4	GNG643_L (MaleCNS:512813)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2ui5	GNG643_L (MaleCNS:512814)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2uic	GNG644_L (MaleCNS:512995)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 644
+VFB_jrmc2d42	LB1b_R (MaleCNS:514546)	is_a	FBbt_00049613	bitter-sensing neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25hl	LB3d_L (MaleCNS:516216)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25hm	LB3d_R (MaleCNS:516218)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02e2	aPhM5_R (MaleCNS:517356)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2ui6	GNG643_R (MaleCNS:517780)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc25g2	LB3a_R (MaleCNS:518542)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc2d4e	LB1c_L (MaleCNS:522754)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d4f	LB1c_R (MaleCNS:522761)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2ui7	GNG643_L (MaleCNS:527308)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc25gq	LB3c_L (MaleCNS:531237)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2d4g	LB1c_L (MaleCNS:533618)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc02de	aPhM1_L (MaleCNS:539074)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25hn	LB3d_R (MaleCNS:550065)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02dn	aPhM2a_R (MaleCNS:555290)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02df	aPhM1_R (MaleCNS:555300)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02dz	aPhM4_R (MaleCNS:555301)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2uid	GNG644_R (MaleCNS:556021)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 644
+VFB_jrmc2d3w	LB1a_R (MaleCNS:556797)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25gd	LB3b_R (MaleCNS:557646)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2d3x	LB1a_L (MaleCNS:557937)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2ui8	GNG643_R (MaleCNS:558249)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2ui9	GNG643_R (MaleCNS:559265)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2uia	GNG643_R (MaleCNS:559266)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc02do	aPhM2a_L (MaleCNS:564193)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2zoe	None (MaleCNS:570367)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc02dg	aPhM1_R (MaleCNS:909498)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25ho	LB3d_R (MaleCNS:916953)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02dh	aPhM1_R (MaleCNS:917920)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02di	aPhM1_L (MaleCNS:917956)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02e0	aPhM5_L (MaleCNS:14742)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02dm	aPhM2a_R (MaleCNS:14844)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02dr	aPhM2b_R (MaleCNS:22354)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2uhs	GNG642_R (MaleCNS:23690)	is_a	FBbt_00051420	adult mechanosensory neuron	adult gnathal ganglion neuron 642
+VFB_jrmc02dt	aPhM3_R (MaleCNS:32719)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25h6	LB3d_R (MaleCNS:33339)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02du	aPhM3_L (MaleCNS:34843)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02dv	aPhM3_L (MaleCNS:46025)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02dw	aPhM3_L (MaleCNS:47851)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02d3	aPhM1_R (MaleCNS:50044)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2d4n	LB1d_L (MaleCNS:54104)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc02d4	aPhM1_R (MaleCNS:65015)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25g6	LB3b_L (MaleCNS:71254)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc02d5	aPhM1_L (MaleCNS:71984)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25gj	LB3c_R (MaleCNS:72059)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc02d6	aPhM1_L (MaleCNS:76378)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02d7	aPhM1_R (MaleCNS:83113)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02d8	aPhM1_R (MaleCNS:83922)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2uhu	GNG643_L (MaleCNS:85471)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc02d9	aPhM1_L (MaleCNS:85952)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25gk	LB3c_R (MaleCNS:92440)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25h7	LB3d_L (MaleCNS:93290)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc2uhv	GNG643_R (MaleCNS:94139)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2uhw	GNG643_R (MaleCNS:99554)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc02da	aPhM1_L (MaleCNS:100328)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2d4c	LB1c_R (MaleCNS:107241)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc02db	aPhM1_L (MaleCNS:108890)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2uhx	GNG643_L (MaleCNS:109884)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc25gl	LB3c_R (MaleCNS:120303)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25h8	LB3d_R (MaleCNS:125405)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25h9	LB3d_L (MaleCNS:130693)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc2uiy	GNG654_R (MaleCNS:131272)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 654
+VFB_jrmc25fq	LB3a_L (MaleCNS:136183)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc2d4o	LB1d_R (MaleCNS:139178)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25fr	LB3a_R (MaleCNS:140619)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25ha	LB3d_L (MaleCNS:140851)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25fs	LB3a_R (MaleCNS:141663)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25gm	LB3c_R (MaleCNS:142827)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2uhy	GNG643_L (MaleCNS:144435)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2uhz	GNG643_L (MaleCNS:152582)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2ui0	GNG643_L (MaleCNS:154161)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2d3s	LB1a_R (MaleCNS:154544)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2ui1	GNG643_L (MaleCNS:155802)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2zo9	None (MaleCNS:158211)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25hb	LB3d_R (MaleCNS:158537)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25g7	LB3b_L (MaleCNS:159772)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25ft	LB3a_L (MaleCNS:160435)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc2ui2	GNG643_R (MaleCNS:161342)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc2d3t	LB1a_R (MaleCNS:163395)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25g8	LB3b_R (MaleCNS:163597)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25fu	LB3a_R (MaleCNS:166190)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25fv	LB3a_L (MaleCNS:167663)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc2d3u	LB1a_L (MaleCNS:173462)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25hc	LB3d_L (MaleCNS:178321)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25fw	LB3a_L (MaleCNS:178913)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25fx	LB3a_R (MaleCNS:183061)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25g9	LB3b_R (MaleCNS:183084)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25ga	LB3b_R (MaleCNS:187492)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25fy	LB3a_L (MaleCNS:187776)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25hd	LB3d_R (MaleCNS:199196)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25fz	LB3a_R (MaleCNS:199308)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25he	LB3d_R (MaleCNS:201075)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25g0	LB3a_L (MaleCNS:203234)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25hf	LB3d_L (MaleCNS:204726)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25gb	LB3b_R (MaleCNS:209155)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25hg	LB3d_R (MaleCNS:210344)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc2uiz	GNG654_L (MaleCNS:238142)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 654
+VFB_jrmc2d4d	LB1c_R (MaleCNS:256844)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25hh	LB3d_R (MaleCNS:261048)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25gn	LB3c_L (MaleCNS:261450)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25go	LB3c_L (MaleCNS:262567)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc02dc	aPhM1_R (MaleCNS:269518)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25gc	LB3b_L (MaleCNS:272263)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25hi	LB3d_L (MaleCNS:312102)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc25hj	LB3d_L (MaleCNS:317616)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02dd	aPhM1_R (MaleCNS:322947)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02dp	aPhM2a_L (MaleCNS:924606)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2uib	GNG643_L (MaleCNS:929105)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 643
+VFB_jrmc25gr	LB3c_L (MaleCNS:933317)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2zoa	None (MaleCNS:939616)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25gs	LB3c_R (MaleCNS:942168)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25gt	LB3c_R (MaleCNS:957530)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2d3y	LB1a_L (MaleCNS:140334446)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d3z	LB1a_L (MaleCNS:144295263)	is_a	FBbt_00051978	labellar taste bristle chemosensory neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25gu	LB3c_L (MaleCNS:158893964)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25ge	LB3b_L (MaleCNS:174444965)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2zob	None (MaleCNS:221800013)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25hq	LB3d_R (MaleCNS:245892505)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02dx	aPhM3_R (MaleCNS:293147307)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25g3	LB3a_L (MaleCNS:456838775)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25hs	LB3d_L (MaleCNS:581710868)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02dq	aPhM2a_L (MaleCNS:637495444)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25hr	LB3d_R (MaleCNS:885642755)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc02dk	aPhM1_L (MaleCNS:958880288)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc02dl	aPhM1_R (MaleCNS:992100189)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc25g5	LB3a_L (MaleCNS:786482749)	is_a	FBbt_00005927	gustatory receptor neuron	water-sensing neuron of labellar taste bristle
+VFB_jrmc25hy	LB4b_L (MaleCNS:816904261)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2d41	LB1b_L (MaleCNS:912379)	is_a	FBbt_00049613	bitter-sensing neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d4h	LB1c_L (MaleCNS:324178811)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2zoi	None (MaleCNS:915443)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc02e3	aPhM5_L (MaleCNS:41796)	is_a	FBbt_00051420	adult mechanosensory neuron	mechanosensory neuron of the adult pharynx
+VFB_jrmc2zo3	None (MaleCNS:46096)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25hz	LB4b_R (MaleCNS:72047)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25gv	LB3c_L (MaleCNS:78240)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2zon	None (MaleCNS:84031)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25gw	LB3c_L (MaleCNS:85806)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2zof	None (MaleCNS:95104)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25gx	LB3c_R (MaleCNS:101087)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2zog	None (MaleCNS:104431)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25i0	LB4b_R (MaleCNS:122806)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2d4i	LB1c_L (MaleCNS:125111)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2zoo	None (MaleCNS:133103)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2zo4	None (MaleCNS:134712)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25gy	LB3c_R (MaleCNS:140015)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25i1	LB4b_L (MaleCNS:152400)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25gz	LB3c_L (MaleCNS:180314)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2zo5	None (MaleCNS:182074)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25h0	LB3c_L (MaleCNS:190769)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25h1	LB3c_R (MaleCNS:202888)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc25h2	LB3c_R (MaleCNS:215556)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2zoh	None (MaleCNS:229544)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25ht	LB3d_L (MaleCNS:236475)	is_a	FBbt_00005927	gustatory receptor neuron	high salt-sensing neuron of labellar taste bristle
+VFB_jrmc2zo6	None (MaleCNS:290114)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2zo7	None (MaleCNS:410963)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2zo8	None (MaleCNS:484601)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2d43	LB1b_L (MaleCNS:511882)	is_a	FBbt_00049613	bitter-sensing neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2zop	None (MaleCNS:511977)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2d44	LB1b_L (MaleCNS:514547)	is_a	FBbt_00049613	bitter-sensing neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25h3	LB3c_R (MaleCNS:516217)	is_a	FBbt_00005927	gustatory receptor neuron	sugar-sensing neuron of labellar taste bristle
+VFB_jrmc2d4j	LB1c_L (MaleCNS:518112)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d4k	LB1c_L (MaleCNS:522753)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2d4l	LB1c_R (MaleCNS:522841)	is_a	FBbt_00110887	gustatory receptor neuron of the labellum	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc25i2	LB4b_R (MaleCNS:538117)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc25i3	LB4b_R (MaleCNS:923024)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2zoj	None (MaleCNS:552784091)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25i4	LB4b_L (MaleCNS:884238775)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2zoq	None (MaleCNS:135958)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2zor	None (MaleCNS:511976)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2zos	None (MaleCNS:513781)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2zom	None (MaleCNS:357238889)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc25i5	LB4b_L (MaleCNS:128129)	is_a	FBbt_00005927	gustatory receptor neuron	labellar taste bristle chemosensory neuron
+VFB_jrmc2zok	None (MaleCNS:555234)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2zol	None (MaleCNS:236599764)	is_a	FBbt_00058244	adult sensory neuron	adult gut-innervating neuron
+VFB_jrmc2uj0	GNG655_R (MaleCNS:180267)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 655
+VFB_jrmc2d45	LB1b_R (MaleCNS:522762)	is_a	FBbt_00049613	bitter-sensing neuron	bitter-sensing neuron of labellar taste bristle
+VFB_jrmc2uj1	GNG655_L (MaleCNS:530212)	is_a	FBbt_00058244	adult sensory neuron	adult gnathal ganglion neuron 655
+VFB_jrmc3bog	CB4246_R (MaleCNS:566476)	is_a	FBbt_00058244	adult sensory neuron	adult CB4246 neuron
+VFB_jrmc3bog	CB4246_R (MaleCNS:566476)	is_a	FBbt_00051420	adult mechanosensory neuron	adult CB4246 neuron
+VFB_jrmc3boh	CB4246_L (MaleCNS:521444)	is_a	FBbt_00058244	adult sensory neuron	adult CB4246 neuron
+VFB_jrmc3boh	CB4246_L (MaleCNS:521444)	is_a	FBbt_00051420	adult mechanosensory neuron	adult CB4246 neuron
+VFB_jrmc20c4	ME_unclear_L (MaleCNS:20735)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cc	ME_unclear_L (MaleCNS:513732)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c9	ME_unclear_L (MaleCNS:108794)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c5	ME_unclear_L (MaleCNS:152673)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c3	ME_unclear_L (MaleCNS:117926)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c6	ME_unclear_L (MaleCNS:130038)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c2	ME_unclear_L (MaleCNS:206313)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c1	ME_unclear_L (MaleCNS:519437)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c8	ME_unclear_R (MaleCNS:64201)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cd	ME_unclear_L (MaleCNS:580196)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20ce	ME_unclear_L (MaleCNS:119899)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cf	ME_unclear_L (MaleCNS:545460)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cg	ME_unclear_L (MaleCNS:213277)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20ch	ME_unclear_R (MaleCNS:130767)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cl	ME_unclear_L (MaleCNS:548371)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20ci	ME_unclear_R (MaleCNS:65540)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20ca	ME_unclear_L (MaleCNS:186033)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cb	ME_unclear_L (MaleCNS:107316)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20c7	ME_unclear_L (MaleCNS:76650)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cm	ME_unclear_L (MaleCNS:527090)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20ck	ME_unclear_L (MaleCNS:539002)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cj	ME_unclear_L (MaleCNS:135563)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20co	ME_unclear_L (MaleCNS:88618)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cp	ME_unclear_R (MaleCNS:145557)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc20cq	ME_unclear_L (MaleCNS:175997)	is_a	FBbt_00048286	adult visual projection neuron	adult optic lobe intrinsic neuron
+VFB_jrmc1b8f	SApp09,SApp22_R (MaleCNS:36718)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8f	SApp09,SApp22_R (MaleCNS:36718)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8g	SApp09,SApp22_R (MaleCNS:41670)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8g	SApp09,SApp22_R (MaleCNS:41670)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8h	SApp09,SApp22_R (MaleCNS:48437)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8h	SApp09,SApp22_R (MaleCNS:48437)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8i	SApp09,SApp22_R (MaleCNS:50292)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8i	SApp09,SApp22_R (MaleCNS:50292)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8j	SApp09,SApp22_R (MaleCNS:57655)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8j	SApp09,SApp22_R (MaleCNS:57655)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8k	SApp09,SApp22_R (MaleCNS:58424)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8k	SApp09,SApp22_R (MaleCNS:58424)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8l	SApp09,SApp22_R (MaleCNS:59144)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8l	SApp09,SApp22_R (MaleCNS:59144)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8m	SApp09,SApp22_R (MaleCNS:61672)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8m	SApp09,SApp22_R (MaleCNS:61672)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b61	SApp06,SApp15_R (MaleCNS:79510)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b61	SApp06,SApp15_R (MaleCNS:79510)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8n	SApp09,SApp22_R (MaleCNS:81283)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8n	SApp09,SApp22_R (MaleCNS:81283)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8o	SApp09,SApp22_R (MaleCNS:86945)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8o	SApp09,SApp22_R (MaleCNS:86945)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8p	SApp09,SApp22_R (MaleCNS:109763)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8p	SApp09,SApp22_R (MaleCNS:109763)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8q	SApp09,SApp22_R (MaleCNS:120242)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8q	SApp09,SApp22_R (MaleCNS:120242)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8r	SApp09,SApp22_R (MaleCNS:253152)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8r	SApp09,SApp22_R (MaleCNS:253152)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8s	SApp09,SApp22_R (MaleCNS:814684)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8s	SApp09,SApp22_R (MaleCNS:814684)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8t	SApp09,SApp22_L (MaleCNS:89347)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8t	SApp09,SApp22_L (MaleCNS:89347)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8u	SApp09,SApp22_L (MaleCNS:119214)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8u	SApp09,SApp22_L (MaleCNS:119214)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8v	SApp09,SApp22_L (MaleCNS:119877)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8v	SApp09,SApp22_L (MaleCNS:119877)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8w	SApp09,SApp22_L (MaleCNS:128531)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8w	SApp09,SApp22_L (MaleCNS:128531)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8x	SApp09,SApp22_L (MaleCNS:153644)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8x	SApp09,SApp22_L (MaleCNS:153644)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8y	SApp09,SApp22_L (MaleCNS:172868)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8y	SApp09,SApp22_L (MaleCNS:172868)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8z	SApp09,SApp22_L (MaleCNS:199918)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b8z	SApp09,SApp22_L (MaleCNS:199918)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b90	SApp09,SApp22_L (MaleCNS:82770)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b90	SApp09,SApp22_L (MaleCNS:82770)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b91	SApp09,SApp22_L (MaleCNS:89046)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b91	SApp09,SApp22_L (MaleCNS:89046)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b92	SApp09,SApp22_L (MaleCNS:101558)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b92	SApp09,SApp22_L (MaleCNS:101558)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b93	SApp09,SApp22_L (MaleCNS:122489)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b93	SApp09,SApp22_L (MaleCNS:122489)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b94	SApp09,SApp22_L (MaleCNS:122753)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b94	SApp09,SApp22_L (MaleCNS:122753)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b95	SApp09,SApp22_L (MaleCNS:122992)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b95	SApp09,SApp22_L (MaleCNS:122992)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b96	SApp09,SApp22_L (MaleCNS:137825)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b96	SApp09,SApp22_L (MaleCNS:137825)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b62	SApp06,SApp15_L (MaleCNS:159329)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b62	SApp06,SApp15_L (MaleCNS:159329)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b97	SApp09,SApp22_L (MaleCNS:165331)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b97	SApp09,SApp22_L (MaleCNS:165331)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b98	SApp09,SApp22_L (MaleCNS:218325)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b98	SApp09,SApp22_L (MaleCNS:218325)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b63	SApp06,SApp15_R (MaleCNS:90679)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b63	SApp06,SApp15_R (MaleCNS:90679)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b99	SApp09,SApp22_R (MaleCNS:120857)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b99	SApp09,SApp22_R (MaleCNS:120857)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9a	SApp09,SApp22_R (MaleCNS:161542)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9a	SApp09,SApp22_R (MaleCNS:161542)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b65	SApp06,SApp15_L (MaleCNS:97567)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b65	SApp06,SApp15_L (MaleCNS:97567)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b66	SApp06,SApp15_L (MaleCNS:120169)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b66	SApp06,SApp15_L (MaleCNS:120169)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b67	SApp06,SApp15_L (MaleCNS:133908)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b67	SApp06,SApp15_L (MaleCNS:133908)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b68	SApp06,SApp15_L (MaleCNS:143082)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b68	SApp06,SApp15_L (MaleCNS:143082)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b69	SApp06,SApp15_L (MaleCNS:146485)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b69	SApp06,SApp15_L (MaleCNS:146485)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6a	SApp06,SApp15_L (MaleCNS:161422)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6a	SApp06,SApp15_L (MaleCNS:161422)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b64	SApp06,SApp15_L (MaleCNS:312400)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b64	SApp06,SApp15_L (MaleCNS:312400)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6e	SApp06,SApp15_R (MaleCNS:153564)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6e	SApp06,SApp15_R (MaleCNS:153564)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9m	SApp09,SApp22_R (MaleCNS:817526)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9m	SApp09,SApp22_R (MaleCNS:817526)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9g	SApp09,SApp22_R (MaleCNS:43559)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9g	SApp09,SApp22_R (MaleCNS:43559)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9h	SApp09,SApp22_R (MaleCNS:53799)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9h	SApp09,SApp22_R (MaleCNS:53799)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9i	SApp09,SApp22_R (MaleCNS:64272)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9i	SApp09,SApp22_R (MaleCNS:64272)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9j	SApp09,SApp22_R (MaleCNS:71443)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9j	SApp09,SApp22_R (MaleCNS:71443)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9k	SApp09,SApp22_R (MaleCNS:82990)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9k	SApp09,SApp22_R (MaleCNS:82990)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6b	SApp06,SApp15_R (MaleCNS:91500)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6b	SApp06,SApp15_R (MaleCNS:91500)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6c	SApp06,SApp15_R (MaleCNS:106125)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6c	SApp06,SApp15_R (MaleCNS:106125)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6d	SApp06,SApp15_R (MaleCNS:143196)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6d	SApp06,SApp15_R (MaleCNS:143196)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9l	SApp09,SApp22_R (MaleCNS:179459)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9l	SApp09,SApp22_R (MaleCNS:179459)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9b	SApp09,SApp22_L (MaleCNS:104605)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9b	SApp09,SApp22_L (MaleCNS:104605)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9c	SApp09,SApp22_L (MaleCNS:140432)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9c	SApp09,SApp22_L (MaleCNS:140432)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9d	SApp09,SApp22_L (MaleCNS:143017)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9d	SApp09,SApp22_L (MaleCNS:143017)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9e	SApp09,SApp22_L (MaleCNS:147908)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9e	SApp09,SApp22_L (MaleCNS:147908)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9f	SApp09,SApp22_L (MaleCNS:163274)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9f	SApp09,SApp22_L (MaleCNS:163274)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9p	SApp09,SApp22_L (MaleCNS:83137)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9p	SApp09,SApp22_L (MaleCNS:83137)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9q	SApp09,SApp22_L (MaleCNS:108941)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9q	SApp09,SApp22_L (MaleCNS:108941)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9r	SApp09,SApp22_L (MaleCNS:124189)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9r	SApp09,SApp22_L (MaleCNS:124189)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9s	SApp09,SApp22_L (MaleCNS:147452)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9s	SApp09,SApp22_L (MaleCNS:147452)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6g	SApp06,SApp15_L (MaleCNS:817576)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6g	SApp06,SApp15_L (MaleCNS:817576)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9n	SApp09,SApp22_R (MaleCNS:82781)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9n	SApp09,SApp22_R (MaleCNS:82781)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9o	SApp09,SApp22_R (MaleCNS:100755)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9o	SApp09,SApp22_R (MaleCNS:100755)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6f	SApp06,SApp15_R (MaleCNS:145804)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6f	SApp06,SApp15_R (MaleCNS:145804)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9w	SApp09,SApp22_R (MaleCNS:110202)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9w	SApp09,SApp22_R (MaleCNS:110202)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9x	SApp09,SApp22_R (MaleCNS:125825)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9x	SApp09,SApp22_R (MaleCNS:125825)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9y	SApp09,SApp22_R (MaleCNS:144434)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9y	SApp09,SApp22_R (MaleCNS:144434)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9z	SApp09,SApp22_R (MaleCNS:148769)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9z	SApp09,SApp22_R (MaleCNS:148769)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6j	SApp06,SApp15_R (MaleCNS:99260)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6j	SApp06,SApp15_R (MaleCNS:99260)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6k	SApp06,SApp15_R (MaleCNS:118641)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6k	SApp06,SApp15_R (MaleCNS:118641)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6h	SApp06,SApp15_R (MaleCNS:80279)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6h	SApp06,SApp15_R (MaleCNS:80279)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6i	SApp06,SApp15_R (MaleCNS:168334)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6i	SApp06,SApp15_R (MaleCNS:168334)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba3	SApp09,SApp22_L (MaleCNS:176396)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba3	SApp09,SApp22_L (MaleCNS:176396)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba0	SApp09,SApp22_R (MaleCNS:103311)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba0	SApp09,SApp22_R (MaleCNS:103311)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba1	SApp09,SApp22_R (MaleCNS:122460)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba1	SApp09,SApp22_R (MaleCNS:122460)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba2	SApp09,SApp22_R (MaleCNS:133389)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba2	SApp09,SApp22_R (MaleCNS:133389)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9t	SApp09,SApp22_L (MaleCNS:100532)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9t	SApp09,SApp22_L (MaleCNS:100532)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9u	SApp09,SApp22_L (MaleCNS:104610)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9u	SApp09,SApp22_L (MaleCNS:104610)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9v	SApp09,SApp22_L (MaleCNS:107282)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b9v	SApp09,SApp22_L (MaleCNS:107282)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba4	SApp09,SApp22_L (MaleCNS:323454)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba4	SApp09,SApp22_L (MaleCNS:323454)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba5	SApp09,SApp22_L (MaleCNS:547197)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba5	SApp09,SApp22_L (MaleCNS:547197)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba7	SApp09,SApp22_R (MaleCNS:109521)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba7	SApp09,SApp22_R (MaleCNS:109521)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba8	SApp09,SApp22_R (MaleCNS:123566)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba8	SApp09,SApp22_R (MaleCNS:123566)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6l	SApp06,SApp15_L (MaleCNS:182152)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6l	SApp06,SApp15_L (MaleCNS:182152)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba6	SApp09,SApp22_L (MaleCNS:120318)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba6	SApp09,SApp22_L (MaleCNS:120318)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1baa	SApp09,SApp22_L (MaleCNS:140748)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1baa	SApp09,SApp22_L (MaleCNS:140748)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6s	SApp06,SApp15_L (MaleCNS:244965)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6s	SApp06,SApp15_L (MaleCNS:244965)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6m	SApp06,SApp15_R (MaleCNS:85566)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6m	SApp06,SApp15_R (MaleCNS:85566)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6n	SApp06,SApp15_R (MaleCNS:154348)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6n	SApp06,SApp15_R (MaleCNS:154348)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6o	SApp06,SApp15_R (MaleCNS:816072)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6o	SApp06,SApp15_R (MaleCNS:816072)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6q	SApp06,SApp15_R (MaleCNS:124570)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6q	SApp06,SApp15_R (MaleCNS:124570)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6r	SApp06,SApp15_R (MaleCNS:132393)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6r	SApp06,SApp15_R (MaleCNS:132393)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6p	SApp06,SApp15_R (MaleCNS:188093)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6p	SApp06,SApp15_R (MaleCNS:188093)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba9	SApp09,SApp22_R (MaleCNS:117729)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1ba9	SApp09,SApp22_R (MaleCNS:117729)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bbi	SApp11,SApp18_R (MaleCNS:41311)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbi	SApp11,SApp18_R (MaleCNS:41311)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbj	SApp11,SApp18_R (MaleCNS:56217)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbj	SApp11,SApp18_R (MaleCNS:56217)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bab	SApp09,SApp22_R (MaleCNS:109547)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bab	SApp09,SApp22_R (MaleCNS:109547)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6t	SApp06,SApp15_L (MaleCNS:155035)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6t	SApp06,SApp15_L (MaleCNS:155035)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6u	SApp06,SApp15_L (MaleCNS:215290)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6u	SApp06,SApp15_L (MaleCNS:215290)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6v	SApp06,SApp15_L (MaleCNS:240137)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6v	SApp06,SApp15_L (MaleCNS:240137)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6z	SApp06,SApp15_R (MaleCNS:101919)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6z	SApp06,SApp15_R (MaleCNS:101919)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bbk	SApp11,SApp18_L (MaleCNS:45836)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbk	SApp11,SApp18_L (MaleCNS:45836)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bad	SApp09,SApp22_L (MaleCNS:542076)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bad	SApp09,SApp22_L (MaleCNS:542076)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bac	SApp09,SApp22_L (MaleCNS:452754)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bac	SApp09,SApp22_L (MaleCNS:452754)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6w	SApp06,SApp15_L (MaleCNS:150027)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6w	SApp06,SApp15_L (MaleCNS:150027)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bbn	SApp11,SApp18_L (MaleCNS:65912)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbn	SApp11,SApp18_L (MaleCNS:65912)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbo	SApp11,SApp18_L (MaleCNS:47680)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbo	SApp11,SApp18_L (MaleCNS:47680)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1b6y	SApp06,SApp15_R (MaleCNS:814345)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6y	SApp06,SApp15_R (MaleCNS:814345)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6x	SApp06,SApp15_L (MaleCNS:150277)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b6x	SApp06,SApp15_L (MaleCNS:150277)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b70	SApp06,SApp15_L (MaleCNS:242617)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b70	SApp06,SApp15_L (MaleCNS:242617)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bag	SApp09,SApp22_R (MaleCNS:113655)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bag	SApp09,SApp22_R (MaleCNS:113655)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bbl	SApp11,SApp18_R (MaleCNS:47050)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbl	SApp11,SApp18_R (MaleCNS:47050)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bae	SApp09,SApp22_R (MaleCNS:99569)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bae	SApp09,SApp22_R (MaleCNS:99569)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bbp	SApp11,SApp18_R (MaleCNS:68881)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbp	SApp11,SApp18_R (MaleCNS:68881)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1b71	SApp06,SApp15_R (MaleCNS:124567)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b71	SApp06,SApp15_R (MaleCNS:124567)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1baf	SApp09,SApp22_R (MaleCNS:77796)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1baf	SApp09,SApp22_R (MaleCNS:77796)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1bbm	SApp11,SApp18_L (MaleCNS:55985)	is_a	FBbt_00048301	adult ascending neuron	sensory neuron of wing campaniform sensillum
+VFB_jrmc1bbm	SApp11,SApp18_L (MaleCNS:55985)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc20cn	ME_unclear_L (MaleCNS:174703)	is_a	FBbt_00007577	adult optic lobe intrinsic neuron	adult visual projection neuron
+VFB_jrmc2znz	FMRFa_Tv_L (MaleCNS:809979)	is_a	FBbt_00053165	adult ventral thoracic neurosecretory neuron	adult metathoracic ventral thoracic neurosecretory neuron
+VFB_jrmc2zo1	FMRFa_Tv_R (MaleCNS:812134)	is_a	FBbt_00053165	adult ventral thoracic neurosecretory neuron	adult mesothoracic ventral thoracic neurosecretory neuron
+VFB_jrmc2zo0	FMRFa_Tv_L (MaleCNS:815454)	is_a	FBbt_00053165	adult ventral thoracic neurosecretory neuron	adult prothoracic ventral thoracic neurosecretory neuron
+VFB_jrmc2zo2	FMRFa_Tv_L (MaleCNS:810586)	is_a	FBbt_00053165	adult ventral thoracic neurosecretory neuron	adult mesothoracic ventral thoracic neurosecretory neuron
+VFB_jrmc2nh9	IN20A.22A049,IN20A.22A067_R (MaleCNS:908557)	is_a	FBbt_20010575	adult IN20A.22A049 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nh8	IN20A.22A049,IN20A.22A067_R (MaleCNS:811673)	is_a	FBbt_20010575	adult IN20A.22A049 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2vec	IN01B038,IN01B056_R (MaleCNS:817161)	is_a	FBbt_20008658	adult IN01B038 neuron	Notch OFF hemilineage neuron|adult interneuron
+VFB_jrmc2hhh	INXXX471_L (MaleCNS:803039)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron
+VFB_jrmc2nha	IN20A.22A049,IN20A.22A067_L (MaleCNS:809759)	is_a	FBbt_20010575	adult IN20A.22A049 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nhb	IN20A.22A049,IN20A.22A067_L (MaleCNS:908470)	is_a	FBbt_20010575	adult IN20A.22A049 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nv6	IN21A023,IN21A024_L (MaleCNS:802480)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5p	IN09A056,IN09A072_L (MaleCNS:803580)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nv7	IN21A023,IN21A024_L (MaleCNS:803691)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5q	IN09A056,IN09A072_L (MaleCNS:807858)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nkc	IN20A.22A061,IN20A.22A066_L (MaleCNS:808295)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5r	IN09A056,IN09A072_L (MaleCNS:811320)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5s	IN09A056,IN09A072_L (MaleCNS:811933)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5t	IN09A056,IN09A072_L (MaleCNS:812647)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nv8	IN21A023,IN21A024_R (MaleCNS:802222)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lk5	IN14A042,IN14A047_L (MaleCNS:809242)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5u	IN09A056,IN09A072_R (MaleCNS:811557)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5v	IN09A056,IN09A072_R (MaleCNS:813278)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nkg	IN20A.22A061,IN20A.22A068_L (MaleCNS:807135)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nm3	IN20A.22A070,IN20A.22A080_L (MaleCNS:809121)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nm4	IN20A.22A070,IN20A.22A080_L (MaleCNS:909797)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nkh	IN20A.22A061,IN20A.22A068_R (MaleCNS:907725)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2qkm	IN08A026,IN08A033_L (MaleCNS:810337)	is_a	FBbt_20009379	adult IN08A026 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2qkn	IN08A026,IN08A033_L (MaleCNS:810837)	is_a	FBbt_20009379	adult IN08A026 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2ved	IN01B038,IN01B056_L (MaleCNS:812677)	is_a	FBbt_20008658	adult IN01B038 neuron	Notch OFF hemilineage neuron|adult interneuron
+VFB_jrmc2vee	IN01B038,IN01B056_L (MaleCNS:905654)	is_a	FBbt_20008658	adult IN01B038 neuron	Notch OFF hemilineage neuron|adult interneuron
+VFB_jrmc2nhc	IN20A.22A049,IN20A.22A067_R (MaleCNS:811180)	is_a	FBbt_20010575	adult IN20A.22A049 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2hhi	INXXX471_R (MaleCNS:824917)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron
+VFB_jrmc2nv9	IN21A023,IN21A024_R (MaleCNS:907818)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nvb	IN21A023,IN21A024_L (MaleCNS:805071)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nva	IN21A023,IN21A024_R (MaleCNS:805305)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lkd	IN14A042,IN14A047_L (MaleCNS:825818)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5w	IN09A056,IN09A072_R (MaleCNS:806373)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2r5x	IN09A056,IN09A072_R (MaleCNS:813726)	is_a	FBbt_20009507	adult IN09A056 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nkd	IN20A.22A061,IN20A.22A066_R (MaleCNS:906083)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nki	IN20A.22A061,IN20A.22A068_L (MaleCNS:806808)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nm5	IN20A.22A070,IN20A.22A080_L (MaleCNS:808961)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nm6	IN20A.22A070,IN20A.22A080_L (MaleCNS:910487)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nm7	IN20A.22A070,IN20A.22A080_R (MaleCNS:808605)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nkj	IN20A.22A061,IN20A.22A068_R (MaleCNS:904327)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lk6	IN14A042,IN14A047_R (MaleCNS:808562)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nvc	IN21A023,IN21A024_R (MaleCNS:803168)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lk7	IN14A042,IN14A047_L (MaleCNS:809660)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2ndi	IN20A.22A036,IN20A.22A072_L (MaleCNS:908819)	is_a	FBbt_20010562	adult IN20A.22A036 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lke	IN14A042,IN14A047_L (MaleCNS:903077)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nke	IN20A.22A061,IN20A.22A066_R (MaleCNS:807822)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nkf	IN20A.22A061,IN20A.22A066_L (MaleCNS:807058)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lkf	IN14A042,IN14A047_R (MaleCNS:804045)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2ndj	IN20A.22A036,IN20A.22A072_L (MaleCNS:905853)	is_a	FBbt_20010562	adult IN20A.22A036 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lk8	IN14A042,IN14A047_R (MaleCNS:810216)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2vef	IN01B038,IN01B056_R (MaleCNS:910759)	is_a	FBbt_20008658	adult IN01B038 neuron	Notch OFF hemilineage neuron|adult interneuron
+VFB_jrmc2nvd	IN21A023,IN21A024_L (MaleCNS:926837)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nve	IN21A023,IN21A024_L (MaleCNS:803650)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nvf	IN21A023,IN21A024_L (MaleCNS:803759)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nkk	IN20A.22A061,IN20A.22A068_L (MaleCNS:805902)	is_a	FBbt_20010587	adult IN20A.22A061 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nvg	IN21A023,IN21A024_R (MaleCNS:804454)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nm8	IN20A.22A070,IN20A.22A080_R (MaleCNS:806375)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nm9	IN20A.22A070,IN20A.22A080_R (MaleCNS:809541)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nma	IN20A.22A070,IN20A.22A080_R (MaleCNS:903401)	is_a	FBbt_20010596	adult IN20A.22A070 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lk9	IN14A042,IN14A047_R (MaleCNS:808740)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2nvh	IN21A023,IN21A024_R (MaleCNS:802994)	is_a	FBbt_20010640	adult IN21A023 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2ndk	IN20A.22A036,IN20A.22A072_R (MaleCNS:804426)	is_a	FBbt_20010562	adult IN20A.22A036 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2ndl	IN20A.22A036,IN20A.22A072_R (MaleCNS:808881)	is_a	FBbt_20010562	adult IN20A.22A036 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2qko	IN08A026,IN08A033_R (MaleCNS:811865)	is_a	FBbt_20009379	adult IN08A026 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2hhj	INXXX471_R (MaleCNS:801371)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron
+VFB_jrmc2lka	IN14A042,IN14A047_L (MaleCNS:808021)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2mdb	IN17A113,IN17A119_L (MaleCNS:805839)	is_a	FBbt_20010271	adult IN17A113 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2pu3	IN06A126,IN06A137_R (MaleCNS:813841)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2pu4	IN06A126,IN06A137_R (MaleCNS:815965)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2pu5	IN06A126,IN06A137_R (MaleCNS:819660)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2m9e	IN17A059,IN17A063_L (MaleCNS:803549)	is_a	FBbt_20010223	adult IN17A059 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2mdc	IN17A113,IN17A119_R (MaleCNS:813252)	is_a	FBbt_20010271	adult IN17A113 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2hhk	INXXX471_L (MaleCNS:801860)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron
+VFB_jrmc2mdd	IN17A113,IN17A119_R (MaleCNS:812009)	is_a	FBbt_20010271	adult IN17A113 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2lkg	IN14A042,IN14A047_L (MaleCNS:850533)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2lkb	IN14A042,IN14A047_R (MaleCNS:810304)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2pu6	IN06A126,IN06A137_L (MaleCNS:817794)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2pu7	IN06A126,IN06A137_R (MaleCNS:817898)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2maw	IN17A080,IN17A083_L (MaleCNS:802000)	is_a	FBbt_20010239	adult IN17A080 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2max	IN17A080,IN17A083_L (MaleCNS:806379)	is_a	FBbt_20010239	adult IN17A080 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2lkh	IN14A042,IN14A047_R (MaleCNS:816246)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2pu8	IN06A126,IN06A137_L (MaleCNS:816120)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2lkc	IN14A042,IN14A047_L (MaleCNS:811100)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2mde	IN17A113,IN17A119_L (MaleCNS:812486)	is_a	FBbt_20010271	adult IN17A113 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2lki	IN14A042,IN14A047_R (MaleCNS:911130)	is_a	FBbt_20009996	adult IN14A042 neuron	Notch ON hemilineage neuron|adult interneuron
+VFB_jrmc2m9f	IN17A059,IN17A063_R (MaleCNS:805013)	is_a	FBbt_20010223	adult IN17A059 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2may	IN17A080,IN17A083_R (MaleCNS:808997)	is_a	FBbt_20010239	adult IN17A080 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2maz	IN17A080,IN17A083_R (MaleCNS:908496)	is_a	FBbt_20010239	adult IN17A080 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2mb0	IN17A080,IN17A083_R (MaleCNS:810206)	is_a	FBbt_20010239	adult IN17A080 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2pu9	IN06A126,IN06A137_L (MaleCNS:805545)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2mkv	IN19A018_R (MaleCNS:800529)	is_a	FBbt_00052046	adult interneuron	Notch ON hemilineage neuron|adult IN19A006 neuron
+VFB_jrmc2mku	IN19A018_L (MaleCNS:800525)	is_a	FBbt_00052046	adult interneuron	Notch ON hemilineage neuron|adult IN19A006 neuron
+VFB_jrmc2m9g	IN17A059,IN17A063_L (MaleCNS:802079)	is_a	FBbt_20010223	adult IN17A059 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2mb1	IN17A080,IN17A083_L (MaleCNS:806945)	is_a	FBbt_20010239	adult IN17A080 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2pua	IN06A126,IN06A137_L (MaleCNS:816014)	is_a	FBbt_20009218	adult IN06A126 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2m9h	IN17A059,IN17A063_R (MaleCNS:804610)	is_a	FBbt_20010223	adult IN17A059 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2mdf	IN17A113,IN17A119_L (MaleCNS:810402)	is_a	FBbt_20010271	adult IN17A113 neuron	Notch ON hemilineage neuron|adult VNC neuron|adult interneuron
+VFB_jrmc2q61	IN06B088_R (MaleCNS:904119)	is_a	FBbt_00052046	adult interneuron	Notch OFF hemilineage neuron|adult IN06B015 neuron
+VFB_jrmc2q62	IN06B088_L (MaleCNS:904310)	is_a	FBbt_00052046	adult interneuron	Notch OFF hemilineage neuron|adult IN06B015 neuron
+VFB_jrmc20et	MNad04,MNad48_R (MaleCNS:814106)	is_a	FBbt_20011125	adult MNad04 neuron	adult motor neuron
+VFB_jrmc20eu	MNad04,MNad48_R (MaleCNS:808926)	is_a	FBbt_20011125	adult MNad04 neuron	adult motor neuron
+VFB_jrmc20ev	MNad04,MNad48_L (MaleCNS:809397)	is_a	FBbt_20011125	adult MNad04 neuron	adult motor neuron
+VFB_jrmc20ew	MNad04,MNad48_R (MaleCNS:809492)	is_a	FBbt_20011125	adult MNad04 neuron	adult motor neuron
+VFB_jrmc20ex	MNad04,MNad48_L (MaleCNS:935161)	is_a	FBbt_20011125	adult MNad04 neuron	adult motor neuron
+VFB_jrmc20m8	MNnm14_L (MaleCNS:806489)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc2sz5	FNM2_L (MaleCNS:928688)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc20hi	MNad18,MNad27_R (MaleCNS:820803)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc20m6	MNnm13_L (MaleCNS:801319)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 2
+VFB_jrmc20ls	MNnm03_L (MaleCNS:802923)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 4
+VFB_jrmc20m4	MNnm11_L (MaleCNS:905210)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 1
+VFB_jrmc20m0	MNnm09_L (MaleCNS:905617)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc20lu	MNnm07,MNnm12_L (MaleCNS:1050011487)	is_a	FBbt_00048235	adult motor neuron	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3
+VFB_jrmc20hj	MNad18,MNad27_R (MaleCNS:817835)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc20hk	MNad18,MNad27_L (MaleCNS:804992)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc20hl	MNad18,MNad27_L (MaleCNS:817927)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc2sz6	FNM2_R (MaleCNS:804245)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc20m9	MNnm14_R (MaleCNS:806403)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc20lv	MNnm07,MNnm12_R (MaleCNS:1050211750)	is_a	FBbt_00048235	adult motor neuron	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3
+VFB_jrmc20m5	MNnm11_R (MaleCNS:803378)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 1
+VFB_jrmc20m1	MNnm09_R (MaleCNS:803765)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc20lw	MNnm07,MNnm12_R (MaleCNS:834952)	is_a	FBbt_00048235	adult motor neuron	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3
+VFB_jrmc20m2	MNnm10_L (MaleCNS:803582)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc20lx	MNnm07,MNnm12_L (MaleCNS:853504)	is_a	FBbt_00048235	adult motor neuron	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3
+VFB_jrmc20hm	MNad18,MNad27_L (MaleCNS:816810)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc20hn	MNad18,MNad27_L (MaleCNS:833211)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc20lt	MNnm03_R (MaleCNS:802151)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 4
+VFB_jrmc20ly	MNnm08_R (MaleCNS:802152)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 5
+VFB_jrmc02nn	hi2 MN_L (MaleCNS:807784)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron
+VFB_jrmc3fu2	ADNM1 MN_R (MaleCNS:801678)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A1
+VFB_jrmc3fu4	ADNM2 MN_R (MaleCNS:813696)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A2
+VFB_jrmc20m3	MNnm10_R (MaleCNS:803558)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron
+VFB_jrmc02no	hi2 MN_R (MaleCNS:802055)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron
+VFB_jrmc20lz	MNnm08_L (MaleCNS:802781)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 5
+VFB_jrmc3fu3	ADNM1 MN_L (MaleCNS:903152)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A1
+VFB_jrmc3fu5	ADNM2 MN_L (MaleCNS:804343)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A2
+VFB_jrmc02np	hi2 MN_L (MaleCNS:808813)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron
+VFB_jrmc02nq	hi2 MN_R (MaleCNS:809985)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron
+VFB_jrmc20hp	MNad18,MNad27_R (MaleCNS:818077)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc20ho	MNad18,MNad27_R (MaleCNS:817133)	is_a	FBbt_20011138	adult MNad18 neuron	adult motor neuron
+VFB_jrmc20m7	MNnm13_R (MaleCNS:903153)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 2
+VFB_jrmc180t	None (MaleCNS:812791)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc180u	None (MaleCNS:813812)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc180v	None (MaleCNS:816056)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc185i	None (MaleCNS:830865)	is_a	FBbt_20011271	adult SNta20 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1810	None (MaleCNS:905769)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18s9	None (MaleCNS:849719)	is_a	FBbt_20011282	adult SNta31 neuron	mechanosensory neuron of chaeta
+VFB_jrmc180w	None (MaleCNS:812658)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc180x	None (MaleCNS:812763)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc180y	None (MaleCNS:815049)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc180z	None (MaleCNS:815197)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18gv	None (MaleCNS:831656)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18ek	None (MaleCNS:811355)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18el	None (MaleCNS:813059)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18em	None (MaleCNS:813477)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18gw	None (MaleCNS:815533)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18gx	None (MaleCNS:815725)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18en	None (MaleCNS:829493)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18gy	None (MaleCNS:911982)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18c6	None (MaleCNS:912266)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18eo	None (MaleCNS:812506)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18c7	None (MaleCNS:813373)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18gz	None (MaleCNS:813805)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18h0	None (MaleCNS:814051)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18h1	None (MaleCNS:814593)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18h2	None (MaleCNS:815222)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18h3	None (MaleCNS:902709)	is_a	FBbt_20011279	adult SNta28 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18c8	None (MaleCNS:912224)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17wp	None (MaleCNS:904753)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17ry	None (MaleCNS:910455)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc18ep	None (MaleCNS:811262)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18cc	None (MaleCNS:813848)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18c9	None (MaleCNS:809453)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18ca	None (MaleCNS:814349)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18cb	None (MaleCNS:818061)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1811	None (MaleCNS:817180)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1812	None (MaleCNS:817470)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17rz	None (MaleCNS:814077)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s0	None (MaleCNS:814930)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s1	None (MaleCNS:813933)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s2	None (MaleCNS:904815)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc1813	None (MaleCNS:814743)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc19fw	None (MaleCNS:821345)	is_a	FBbt_20011295	adult SNta44 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1814	None (MaleCNS:909273)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc188s	None (MaleCNS:929502)	is_a	FBbt_20011272	adult SNta21 neuron	mechanosensory neuron of chaeta
+VFB_jrmc188t	None (MaleCNS:816044)	is_a	FBbt_20011272	adult SNta21 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1815	None (MaleCNS:819590)	is_a	FBbt_20011270	adult SNta19 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17wq	None (MaleCNS:807178)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17wr	None (MaleCNS:807335)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17ws	None (MaleCNS:808035)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17wt	None (MaleCNS:808175)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17wu	None (MaleCNS:808244)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s3	None (MaleCNS:808285)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17wv	None (MaleCNS:808381)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17ww	None (MaleCNS:808745)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17wx	None (MaleCNS:808809)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s4	None (MaleCNS:812366)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s5	None (MaleCNS:812892)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s6	None (MaleCNS:812992)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s7	None (MaleCNS:813254)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s8	None (MaleCNS:813840)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17s9	None (MaleCNS:813934)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sa	None (MaleCNS:814057)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sb	None (MaleCNS:814354)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sc	None (MaleCNS:814476)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sd	None (MaleCNS:815052)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17se	None (MaleCNS:823271)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sf	None (MaleCNS:902507)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17wy	None (MaleCNS:904849)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17wz	None (MaleCNS:904925)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sg	None (MaleCNS:912272)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sh	None (MaleCNS:919615)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x0	None (MaleCNS:924232)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc188z	None (MaleCNS:821807)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17x1	None (MaleCNS:809023)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17si	None (MaleCNS:809382)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x2	None (MaleCNS:809530)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x3	None (MaleCNS:809895)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sj	None (MaleCNS:812110)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sk	None (MaleCNS:812662)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sl	None (MaleCNS:813708)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sm	None (MaleCNS:813882)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sn	None (MaleCNS:813939)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17so	None (MaleCNS:814275)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sp	None (MaleCNS:814621)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sq	None (MaleCNS:814681)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sr	None (MaleCNS:814745)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17ss	None (MaleCNS:814796)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17st	None (MaleCNS:815077)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17su	None (MaleCNS:815340)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sv	None (MaleCNS:816417)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x4	None (MaleCNS:902605)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sw	None (MaleCNS:903386)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x5	None (MaleCNS:908752)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x6	None (MaleCNS:909011)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x7	None (MaleCNS:919591)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x8	None (MaleCNS:807744)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17x9	None (MaleCNS:808056)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xa	None (MaleCNS:808138)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xb	None (MaleCNS:808145)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xc	None (MaleCNS:808225)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xd	None (MaleCNS:808405)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xe	None (MaleCNS:808666)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xf	None (MaleCNS:808668)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xg	None (MaleCNS:808828)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xh	None (MaleCNS:808954)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sx	None (MaleCNS:812999)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sy	None (MaleCNS:813341)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17sz	None (MaleCNS:813479)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t0	None (MaleCNS:813967)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t1	None (MaleCNS:813984)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t2	None (MaleCNS:814563)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xi	None (MaleCNS:902895)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xj	None (MaleCNS:804852)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xk	None (MaleCNS:808196)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xl	None (MaleCNS:808921)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xm	None (MaleCNS:809032)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xn	None (MaleCNS:809383)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xo	None (MaleCNS:809468)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xp	None (MaleCNS:810014)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t3	None (MaleCNS:810519)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t4	None (MaleCNS:810919)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t5	None (MaleCNS:812457)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t6	None (MaleCNS:812552)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t7	None (MaleCNS:814129)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t8	None (MaleCNS:814577)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17t9	None (MaleCNS:814860)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xq	None (MaleCNS:907770)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xr	None (MaleCNS:909805)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xs	None (MaleCNS:927735)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc18eq	None (MaleCNS:829857)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18er	None (MaleCNS:812080)	is_a	FBbt_20011278	adult SNta27 neuron	mechanosensory neuron of chaeta
+VFB_jrmc18cd	None (MaleCNS:813908)	is_a	FBbt_20011276	adult SNta25 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jq	None (MaleCNS:809587)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jr	None (MaleCNS:809617)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17js	None (MaleCNS:811106)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jt	None (MaleCNS:811770)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ju	None (MaleCNS:812055)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jv	None (MaleCNS:812254)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jw	None (MaleCNS:812549)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jx	None (MaleCNS:812569)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jy	None (MaleCNS:812955)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jz	None (MaleCNS:812995)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k0	None (MaleCNS:813412)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k1	None (MaleCNS:813551)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k2	None (MaleCNS:813630)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k3	None (MaleCNS:813865)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k4	None (MaleCNS:814012)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k5	None (MaleCNS:814013)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k6	None (MaleCNS:814256)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k7	None (MaleCNS:814343)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k8	None (MaleCNS:814512)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17k9	None (MaleCNS:814520)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ka	None (MaleCNS:814573)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kb	None (MaleCNS:814609)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kc	None (MaleCNS:814620)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kd	None (MaleCNS:814726)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ke	None (MaleCNS:814813)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kf	None (MaleCNS:814829)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kg	None (MaleCNS:814976)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kh	None (MaleCNS:815055)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ki	None (MaleCNS:815106)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kj	None (MaleCNS:815266)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kk	None (MaleCNS:815382)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kl	None (MaleCNS:815434)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17km	None (MaleCNS:815459)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kn	None (MaleCNS:815703)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ko	None (MaleCNS:815712)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kp	None (MaleCNS:815765)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kq	None (MaleCNS:815892)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kr	None (MaleCNS:815904)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ks	None (MaleCNS:815968)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kt	None (MaleCNS:816086)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ku	None (MaleCNS:816114)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kv	None (MaleCNS:816135)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kw	None (MaleCNS:816528)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kx	None (MaleCNS:816546)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ky	None (MaleCNS:816567)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17kz	None (MaleCNS:816618)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l0	None (MaleCNS:816769)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l1	None (MaleCNS:817083)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l2	None (MaleCNS:817225)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l3	None (MaleCNS:817446)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l4	None (MaleCNS:817456)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l5	None (MaleCNS:817514)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l6	None (MaleCNS:903552)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l8	None (MaleCNS:907283)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17l9	None (MaleCNS:907984)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17la	None (MaleCNS:909450)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lb	None (MaleCNS:912698)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lc	None (MaleCNS:912718)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ld	None (MaleCNS:912923)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17le	None (MaleCNS:913246)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1bd5	None (MaleCNS:818960)	is_a	FBbt_00058257	adult chordotonal neuron	femoral chordotonal club neuron
+VFB_jrmc17hr	None (MaleCNS:806595)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17hs	None (MaleCNS:806637)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ht	None (MaleCNS:807651)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17hu	None (MaleCNS:807986)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17hv	None (MaleCNS:808275)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17hw	None (MaleCNS:808565)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17hx	None (MaleCNS:808633)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17hy	None (MaleCNS:808917)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17hz	None (MaleCNS:810808)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i0	None (MaleCNS:811373)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i1	None (MaleCNS:811440)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i2	None (MaleCNS:812589)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i3	None (MaleCNS:812776)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i4	None (MaleCNS:812866)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i5	None (MaleCNS:813010)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i6	None (MaleCNS:813514)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i8	None (MaleCNS:813762)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17i9	None (MaleCNS:813776)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ia	None (MaleCNS:813802)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ib	None (MaleCNS:813830)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ic	None (MaleCNS:813837)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17id	None (MaleCNS:813940)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ie	None (MaleCNS:813941)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17if	None (MaleCNS:814001)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ig	None (MaleCNS:814071)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ih	None (MaleCNS:814098)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ii	None (MaleCNS:814257)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ij	None (MaleCNS:814405)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ik	None (MaleCNS:814439)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17il	None (MaleCNS:814548)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17im	None (MaleCNS:814617)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17in	None (MaleCNS:814635)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17io	None (MaleCNS:814648)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ip	None (MaleCNS:814657)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17iq	None (MaleCNS:814797)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ir	None (MaleCNS:814799)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17is	None (MaleCNS:814851)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17iu	None (MaleCNS:814877)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17iv	None (MaleCNS:814885)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17iw	None (MaleCNS:814992)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ix	None (MaleCNS:815006)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17iy	None (MaleCNS:815023)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17iz	None (MaleCNS:815137)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j0	None (MaleCNS:815191)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j1	None (MaleCNS:815218)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j2	None (MaleCNS:815275)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j3	None (MaleCNS:815361)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j4	None (MaleCNS:815530)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j5	None (MaleCNS:815618)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j6	None (MaleCNS:815726)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j7	None (MaleCNS:815755)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j8	None (MaleCNS:815815)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17j9	None (MaleCNS:815844)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ja	None (MaleCNS:815888)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jb	None (MaleCNS:815925)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jc	None (MaleCNS:816116)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jd	None (MaleCNS:816204)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17je	None (MaleCNS:816245)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jf	None (MaleCNS:903637)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jg	None (MaleCNS:906073)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jh	None (MaleCNS:906075)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ji	None (MaleCNS:907983)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jj	None (MaleCNS:911279)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jk	None (MaleCNS:911904)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jl	None (MaleCNS:912109)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jm	None (MaleCNS:912110)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jn	None (MaleCNS:912242)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jo	None (MaleCNS:912334)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17jp	None (MaleCNS:912350)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1b5l	None (MaleCNS:817376)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1b5m	None (MaleCNS:815827)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc17lf	None (MaleCNS:807664)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lg	None (MaleCNS:813050)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lh	None (MaleCNS:813210)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17li	None (MaleCNS:813225)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lj	None (MaleCNS:813230)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lk	None (MaleCNS:813631)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ll	None (MaleCNS:813811)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lm	None (MaleCNS:814386)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ln	None (MaleCNS:814472)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lo	None (MaleCNS:814578)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lp	None (MaleCNS:814642)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lq	None (MaleCNS:814757)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lr	None (MaleCNS:814760)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ls	None (MaleCNS:814776)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lu	None (MaleCNS:815028)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lv	None (MaleCNS:815638)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lw	None (MaleCNS:815775)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lx	None (MaleCNS:815865)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ly	None (MaleCNS:816390)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17lz	None (MaleCNS:816525)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m0	None (MaleCNS:816526)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m1	None (MaleCNS:816883)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m2	None (MaleCNS:817468)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m3	None (MaleCNS:817520)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m4	None (MaleCNS:818816)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m5	None (MaleCNS:821730)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m6	None (MaleCNS:909448)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m7	None (MaleCNS:911587)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m8	None (MaleCNS:911920)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17m9	None (MaleCNS:911921)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ma	None (MaleCNS:810111)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mb	None (MaleCNS:814198)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mc	None (MaleCNS:814320)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17md	None (MaleCNS:815166)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17me	None (MaleCNS:815175)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mf	None (MaleCNS:815202)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mg	None (MaleCNS:815244)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mh	None (MaleCNS:815583)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mi	None (MaleCNS:815611)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mj	None (MaleCNS:815740)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mk	None (MaleCNS:815771)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ml	None (MaleCNS:815779)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mm	None (MaleCNS:815807)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mn	None (MaleCNS:815973)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mo	None (MaleCNS:816105)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mp	None (MaleCNS:816261)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mq	None (MaleCNS:816428)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mr	None (MaleCNS:816581)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ms	None (MaleCNS:816641)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mt	None (MaleCNS:816699)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mu	None (MaleCNS:816784)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mv	None (MaleCNS:816877)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mw	None (MaleCNS:817027)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mx	None (MaleCNS:817062)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17my	None (MaleCNS:817138)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17mz	None (MaleCNS:817299)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n0	None (MaleCNS:818012)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n1	None (MaleCNS:818099)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n2	None (MaleCNS:818164)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ta	None (MaleCNS:814659)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17tb	None (MaleCNS:815030)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17tc	None (MaleCNS:903437)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17td	None (MaleCNS:911726)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17te	None (MaleCNS:912899)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc1bd6	None (MaleCNS:814486)	is_a	FBbt_00058257	adult chordotonal neuron	femoral chordotonal club neuron
+VFB_jrmc1bd7	None (MaleCNS:815497)	is_a	FBbt_00058257	adult chordotonal neuron	femoral chordotonal club neuron
+VFB_jrmc1bd8	None (MaleCNS:815423)	is_a	FBbt_00058257	adult chordotonal neuron	femoral chordotonal club neuron
+VFB_jrmc17n3	None (MaleCNS:804694)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1892	None (MaleCNS:807667)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n4	None (MaleCNS:811217)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n5	None (MaleCNS:814226)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n6	None (MaleCNS:814756)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n7	None (MaleCNS:815738)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1893	None (MaleCNS:905611)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n8	None (MaleCNS:813033)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17n9	None (MaleCNS:813789)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17na	None (MaleCNS:813999)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nb	None (MaleCNS:814580)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nc	None (MaleCNS:815212)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nd	None (MaleCNS:816040)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ne	None (MaleCNS:816509)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nf	None (MaleCNS:816827)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ng	None (MaleCNS:913251)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nh	None (MaleCNS:813609)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ni	None (MaleCNS:813997)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nj	None (MaleCNS:814096)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nk	None (MaleCNS:815550)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nl	None (MaleCNS:816312)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nm	None (MaleCNS:818371)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nn	None (MaleCNS:910459)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17no	None (MaleCNS:910460)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17np	None (MaleCNS:814447)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nq	None (MaleCNS:905925)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nr	None (MaleCNS:813370)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ns	None (MaleCNS:814147)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nt	None (MaleCNS:814880)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nu	None (MaleCNS:815438)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nv	None (MaleCNS:816031)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nw	None (MaleCNS:816107)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc16z4	None (MaleCNS:808065)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16z5	None (MaleCNS:808139)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16z6	None (MaleCNS:809096)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16z7	None (MaleCNS:809145)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc17o1	None (MaleCNS:804142)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o2	None (MaleCNS:814172)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o3	None (MaleCNS:816259)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nx	None (MaleCNS:808343)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ny	None (MaleCNS:813961)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17nz	None (MaleCNS:816300)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o0	None (MaleCNS:816622)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc16z8	None (MaleCNS:808286)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc1b5n	None (MaleCNS:818337)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of haltere campaniform sensillum
+VFB_jrmc1899	None (MaleCNS:809086)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o7	None (MaleCNS:813446)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o8	None (MaleCNS:905991)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o9	None (MaleCNS:911588)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1894	None (MaleCNS:805200)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1895	None (MaleCNS:807806)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1896	None (MaleCNS:808589)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o4	None (MaleCNS:813793)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o5	None (MaleCNS:816092)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17o6	None (MaleCNS:912422)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1897	None (MaleCNS:809687)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1898	None (MaleCNS:810360)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1890	None (MaleCNS:812260)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1891	None (MaleCNS:812697)	is_a	FBbt_20011273	adult SNta22 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17oa	None (MaleCNS:815169)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17ob	None (MaleCNS:815441)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc16za	None (MaleCNS:808854)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16z9	None (MaleCNS:812122)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16ze	None (MaleCNS:807210)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc17od	None (MaleCNS:814423)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc16zb	None (MaleCNS:807130)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16zc	None (MaleCNS:807943)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc17oc	None (MaleCNS:814449)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1bd9	None (MaleCNS:819645)	is_a	FBbt_00058257	adult chordotonal neuron	femoral chordotonal club neuron
+VFB_jrmc16zf	None (MaleCNS:810591)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16zd	None (MaleCNS:807189)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc17oh	None (MaleCNS:814697)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc16zg	None (MaleCNS:808494)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc17og	None (MaleCNS:815920)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc1bda	None (MaleCNS:909836)	is_a	FBbt_00058257	adult chordotonal neuron	femoral chordotonal club neuron
+VFB_jrmc17oe	None (MaleCNS:909449)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc16zj	None (MaleCNS:810821)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16zi	None (MaleCNS:807490)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16zk	None (MaleCNS:810990)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc17oi	None (MaleCNS:816268)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc17xu	None (MaleCNS:809413)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17xt	None (MaleCNS:809623)	is_a	FBbt_00048508	mechanosensory neuron of chaeta	wing bristle mechanosensory neuron
+VFB_jrmc17oj	None (MaleCNS:815980)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta
+VFB_jrmc16zl	None (MaleCNS:812236)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc16zh	None (MaleCNS:811283)	is_a	FBbt_00048057	sensory neuron of campaniform sensillum	sensory neuron of wing campaniform sensillum
+VFB_jrmc17of	None (MaleCNS:816097)	is_a	FBbt_20011263	adult SNta02 neuron	mechanosensory neuron of chaeta

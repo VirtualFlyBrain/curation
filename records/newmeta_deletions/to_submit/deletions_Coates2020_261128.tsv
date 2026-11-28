@@ -1,0 +1,11 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_001011l3	WPNB1#2 (FAFB:3601125)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 1 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011l6	WPNB2#2 (FAFB:3755537)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 2 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011lb	WPNB1#1 (FAFB:3821611)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 1 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011lh	WPNB3#4 (FAFB:3871868)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 3 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011lp	WPNB3#5 (FAFB:4271367)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 3 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011mf	WPNB2#1 (FAFB:6097229)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 2 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011ml	WPNB3#2 (FAFB:6478900)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 3 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011mq	WPNB3#6 (FAFB:6792329)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 3 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011kr	WPNB3#3 (FAFB:720956)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 3 bilaterally projecting wind sensitive wedge projection neuron
+VFB_001011mz	WPNB3#1 (FAFB:7276604)	is_a	FBbt_00048517	wind sensitive wedge projection neuron	tier 3 bilaterally projecting wind sensitive wedge projection neuron

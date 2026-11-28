@@ -1,0 +1,15 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_00102eu3	A10j_a1r (L1EM:9640873)	is_a	FBbt_00111260	larval A10j neuron	larval abdominal 1 A10j neuron|larval nociceptive projection neuron
+VFB_00102fij	Gust PN to LH right (L1EM:17819985)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron
+VFB_00102ekj	Thermo PN 5 (L1EM:4260935)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron
+VFB_00102eqf	PN (L1EM:8293958)	is_a	FBbt_00007392	projection neuron	larval cool cell thermosensory projection neuron|larval external gustatory projection neuron
+VFB_00102f2l	PN (L1EM:13858824)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron
+VFB_00102ezt	Gust PN to LH left (L1EM:12360656)	is_a	FBbt_00047947	larval gustatory projection neuron	larval external gustatory projection neuron
+VFB_00102f91	Gustatory? PN right (L1EM:16457812)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00102ejb	PN of GPhN to LH (left) (L1EM:3650006)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00102f06	Gustatory? PN left; PN from MN sensory left (L1EM:12424328)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00102fi3	PN (L1EM:17743170)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron
+VFB_00102ejs	PN (L1EM:3869488)	is_a	FBbt_00007392	projection neuron	larval cool cell thermosensory projection neuron|larval external gustatory projection neuron
+VFB_00102fml	A10j_a1l (L1EM:21250110)	is_a	FBbt_00111260	larval A10j neuron	larval abdominal 1 A10j neuron|larval nociceptive projection neuron
+VFB_00102f6v	PN of GPhN to LH; in mACT(?) right (L1EM:15829660)	is_a	FBbt_00007392	projection neuron	larval external gustatory projection neuron|larval pharyngeal gustatory projection neuron
+VFB_00102eij	Thermo PN 7 (L1EM:3002410)	is_a	FBbt_00047949	larval thermosensory projection neuron	larval cool cell thermosensory projection neuron

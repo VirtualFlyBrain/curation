@@ -1,0 +1,59 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_jrcv07wd	IN19A006_T3_R (MANC:10237)	is_a	FBbt_00052046	adult interneuron	Notch ON hemilineage neuron|adult IN19A006 neuron|secondary neuron
+VFB_jrcv0813	MNnm04_CvN_R (MANC:10407)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A1|primary neuron
+VFB_jrcv085y	IN19A006_T3_L (MANC:10582)	is_a	FBbt_00052046	adult interneuron	Notch ON hemilineage neuron|adult IN19A006 neuron|secondary neuron
+VFB_jrcv08ih	MNnm10_DProN_R (MANC:11033)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron
+VFB_jrcv08j7	MNnm08_DProN_L (MANC:11059)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 5|secondary neuron
+VFB_jrcv08vf	INXXX007_A3_R (MANC:11499)	is_a	FBbt_00052046	adult interneuron	adult INXXX007 neuron|primary neuron
+VFB_jrcv08wd	AN05B094_T2_R (MANC:11533)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN05B094 neuron|primary neuron
+VFB_jrcv08y0	AN05B023_A9_R (MANC:11592)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv0982	MNnm08_DProN_R (MANC:11954)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 5|secondary neuron
+VFB_jrcv0988	AN05B023_A6_R (MANC:11960)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv09dk	AN06B015_T3_R (MANC:12152)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B015 neuron|primary neuron
+VFB_jrcv09k9	AN05B094_T2_L (MANC:12393)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN05B094 neuron|primary neuron
+VFB_jrcv09md	AN06B031_T2_R (MANC:12469)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B031 neuron|secondary neuron
+VFB_jrcv09q3	MNnm09_DProN_L (MANC:12603)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron
+VFB_jrcv09rg	AN05B023_T2_R (MANC:12652)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv09rk	AN06B031_T2_L (MANC:12656)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B031 neuron|secondary neuron
+VFB_jrcv09s4	IN06B015_A1_L (MANC:12676)	is_a	FBbt_00052046	adult interneuron	Notch OFF hemilineage neuron|adult IN06B015 neuron|primary neuron
+VFB_jrcv09t6	AN05B023_A2_L (MANC:12714)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv09ul	AN07B015_T1_R (MANC:12765)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult fruitless dPr-b neuron|secondary neuron
+VFB_jrcv09ym	AN06B023_T2_R (MANC:12910)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B023 neuron|secondary neuron
+VFB_jrcv0a2w	AN06B015_T3_L (MANC:13064)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B015 neuron|primary neuron
+VFB_jrcv0a3v	AN07B015_T1_L (MANC:13099)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult fruitless dPr-b neuron|secondary neuron
+VFB_jrcv0a50	IN06B015_A1_R (MANC:13140)	is_a	FBbt_00052046	adult interneuron	Notch OFF hemilineage neuron|adult IN06B015 neuron|primary neuron
+VFB_jrcv0a6b	AN05B023_A6_L (MANC:13187)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv0add	AN05B023_T2_L (MANC:13441)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv0as6	MNnm13_DProN_L (MANC:13974)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 2|primary neuron
+VFB_jrcv0av3	MNnm06_DProN_R (MANC:14079)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron
+VFB_jrcv0b85	MNnm05_CvN_R (MANC:14549)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A2|secondary neuron
+VFB_jrcv0bm1	MNnm14_DProN_R (MANC:15049)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron
+VFB_jrcv0bm9	MNhm40_AbN1_L (MANC:15057)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron|secondary neuron
+VFB_jrcv0brg	MNnm13_DProN_R (MANC:15244)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 2|primary neuron
+VFB_jrcv0c6l	MNnm07_DProN_R (MANC:15789)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3|primary neuron
+VFB_jrcv0cab	MNnm12_DProN_L (MANC:15923)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3|primary neuron
+VFB_jrcv0ci1	MNhm39_AbN1_L (MANC:16201)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron|secondary neuron
+VFB_jrcv0cim	MNhm39_AbN1_R (MANC:16222)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron|secondary neuron
+VFB_jrcv0dkz	AN05B023_A2_R (MANC:17603)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv0dmd	MNnm05_CvN_L (MANC:17653)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A2|secondary neuron
+VFB_jrcv0dmo	MNfl10_ProLN_L (MANC:17664)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron|secondary neuron
+VFB_jrcv0e2h	INXXX007_A3_L (MANC:18233)	is_a	FBbt_00052046	adult interneuron	adult INXXX007 neuron|primary neuron
+VFB_jrcv0e9f	MNfl10_ProLN_R (MANC:18483)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron|secondary neuron
+VFB_jrcv0efx	MNnm12_DProN_R (MANC:18717)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3|primary neuron
+VFB_jrcv0fq2	MNml10_MesoLN_L (MANC:20378)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron|secondary neuron
+VFB_jrcv0g3g	MNnm04_CvN_L (MANC:20860)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	adult cervical nerve neck motor neuron A1|primary neuron
+VFB_jrcv0g6h	MNhm40_AbN1_R (MANC:20969)	is_a	FBbt_00051966	haltere muscle motor neuron	Notch OFF hemilineage neuron|haltere axillary muscle I2 motor neuron|secondary neuron
+VFB_jrcv0gov	AN06B023_T2_L (MANC:21631)	is_a	FBbt_00048301	adult ascending neuron	Notch OFF hemilineage neuron|adult AN06B023 neuron|secondary neuron
+VFB_jrcv0gzk	AN05B023_A9_L (MANC:22016)	is_a	FBbt_00111517	adult pheromone projection neuron 1	Notch OFF hemilineage neuron|adult AN05B023 neuron|secondary neuron
+VFB_jrcv0hoj	AN01A055_T1_R (MANC:22915)	is_a	FBbt_00048301	adult ascending neuron	Notch ON hemilineage neuron|adult AN01A055 neuron|primary neuron
+VFB_jrcv0igx	MNnm11_DProN_R (MANC:23937)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 1|primary neuron
+VFB_jrcv0imt	MNnm09_DProN_R (MANC:24149)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron
+VFB_jrcv0j9r	MNnm06_DProN_L (MANC:24975)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron
+VFB_jrcv0krw	MNnm07_DProN_L (MANC:26924)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 3|primary neuron
+VFB_jrcv0lqp	AN01A055_T1_L (MANC:28177)	is_a	FBbt_00048301	adult ascending neuron	Notch ON hemilineage neuron|adult AN01A055 neuron|primary neuron
+VFB_jrcv0mrp	MNml10_MesoLN_R (MANC:29509)	is_a	FBbt_00052046	adult interneuron	adult INXXX471 neuron|secondary neuron
+VFB_jrcv0z6i	MNnm03_DProN_R (MANC:45594)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 4|primary neuron
+VFB_jrcv274e	MNnm11_DProN_L (MANC:102542)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 1|primary neuron
+VFB_jrcv3an0	MNnm14_DProN_L (MANC:153756)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron
+VFB_jrcv3d40	MNnm03_DProN_L (MANC:156960)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron 4|primary neuron
+VFB_jrcv3twh	MNnm10_DProN_L (MANC:178721)	is_a	FBbt_00051967	neck muscle motor neuron of VNC	Notch OFF hemilineage neuron|adult dorsal prothoracic nerve neck motor neuron|secondary neuron

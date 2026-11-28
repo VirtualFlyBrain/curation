@@ -1,0 +1,17 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_001015b4	CRZ 3 left (L1EM:7476468)	is_a	FBbt_00051985	larval ring gland projection neuron	larval corazonin neuron of pars lateralis
+VFB_001015b4	CRZ 3 left (L1EM:7476468)	is_a	FBbt_00052004	larval corazonin neuron	larval corazonin neuron of pars lateralis
+VFB_0010159n	CRZ 3 right (L1EM:3727004)	is_a	FBbt_00051985	larval ring gland projection neuron	larval corazonin neuron of pars lateralis
+VFB_0010159n	CRZ 3 right (L1EM:3727004)	is_a	FBbt_00052004	larval corazonin neuron	larval corazonin neuron of pars lateralis
+VFB_0010159r	CRZ 2 right (L1EM:3762787)	is_a	FBbt_00051985	larval ring gland projection neuron	larval corazonin neuron of pars lateralis
+VFB_0010159r	CRZ 2 right (L1EM:3762787)	is_a	FBbt_00052004	larval corazonin neuron	larval corazonin neuron of pars lateralis
+VFB_0010159o	CRZ 1 right (L1EM:3727026)	is_a	FBbt_00051985	larval ring gland projection neuron	larval corazonin neuron of pars lateralis
+VFB_0010159o	CRZ 1 right (L1EM:3727026)	is_a	FBbt_00052004	larval corazonin neuron	larval corazonin neuron of pars lateralis
+VFB_0010159z	CRZ 2 left (L1EM:3926438)	is_a	FBbt_00051985	larval ring gland projection neuron	larval corazonin neuron of pars lateralis
+VFB_0010159z	CRZ 2 left (L1EM:3926438)	is_a	FBbt_00052004	larval corazonin neuron	larval corazonin neuron of pars lateralis
+VFB_001015a0	CRZ 1 left (L1EM:3926669)	is_a	FBbt_00051985	larval ring gland projection neuron	larval corazonin neuron of pars lateralis
+VFB_001015a0	CRZ 1 left (L1EM:3926669)	is_a	FBbt_00052004	larval corazonin neuron	larval corazonin neuron of pars lateralis
+VFB_001015al	Capa left (L1EM:5469039)	is_a	FBbt_00051985	larval ring gland projection neuron	larval subesophageal Capability neuron
+VFB_001015al	Capa left (L1EM:5469039)	is_a	FBbt_00047737	larval Capability neuron	larval subesophageal Capability neuron
+VFB_001015ad	Capa right (L1EM:4874953)	is_a	FBbt_00051985	larval ring gland projection neuron	larval subesophageal Capability neuron
+VFB_001015ad	Capa right (L1EM:4874953)	is_a	FBbt_00047737	larval Capability neuron	larval subesophageal Capability neuron

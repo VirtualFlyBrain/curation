@@ -1,0 +1,13 @@
+subject_id	object	pub	relation	comment	subject_name
+VFB_jrchk7xk	adult WEDPN14 neuron	doi:10.1016/j.cell.2026.08.015	is_a	hemibrain:v1.2.1 261128	WEDPN14_R (FlyEM-HB:1080886521)
+VFB_jrchjrcr	adult ALBN1 neuron	doi:10.1016/j.cell.2026.08.015	is_a	hemibrain:v1.2.1 261128	ALBN1_R (FlyEM-HB:1670969318)
+VFB_jrchjrcs	adult ALBN1 neuron	doi:10.1016/j.cell.2026.08.015	is_a	hemibrain:v1.2.1 261128	ALBN1(ADL28)_L (FlyEM-HB:1731354634)
+VFB_jrchk7je	adult antennal lobe projection neuron VP3 t10ALT	FlyBase:FBrf0246456	is_a	hemibrain:v1.2.1 261128	VP3+_l2PN(t10ALT)_R (FlyEM-HB:1788676257)
+VFB_jrchk7jd	adult antennal lobe projection neuron VP3 t10ALT	FlyBase:FBrf0246456	is_a	hemibrain:v1.2.1 261128	VP3+_l2PN(t10ALT)_R (FlyEM-HB:1883443112)
+VFB_jrchk7xj	adult WEDPN14 neuron	doi:10.1016/j.cell.2026.08.015	is_a	hemibrain:v1.2.1 261128	WEDPN14_R (FlyEM-HB:2096909882)
+VFB_jrchk7iv	adult antennal lobe projection neuron VP1l+ lvPN 1	FlyBase:FBrf0246456	is_a	hemibrain:v1.2.1 261128	VP1l+_lvPN_R (FlyEM-HB:2289223313)
+VFB_jrchjz4f	adult LHCENT10 neuron	doi:10.1016/j.cell.2026.08.015	is_a	hemibrain:v1.2.1 261128	LHCENT10_R (FlyEM-HB:329225149)
+VFB_jrchjz4e	adult LHCENT10 neuron	doi:10.1016/j.cell.2026.08.015	is_a	hemibrain:v1.2.1 261128	LHCENT10_R (FlyEM-HB:329897255)
+VFB_jrchk7iu	adult antennal lobe projection neuron VP1l+ lvPN 1	FlyBase:FBrf0246456	is_a	hemibrain:v1.2.1 261128	VP1l+_lvPN_R (FlyEM-HB:509626405)
+VFB_jrchk7it	adult antennal lobe projection neuron VP1l+ lvPN 1	FlyBase:FBrf0246456	is_a	hemibrain:v1.2.1 261128	VP1l+_lvPN_R (FlyEM-HB:5812996748)
+VFB_jrchk7xi	adult WEDPN14 neuron	doi:10.1016/j.cell.2026.08.015	is_a	hemibrain:v1.2.1 261128	WEDPN14_R (FlyEM-HB:5813062331)

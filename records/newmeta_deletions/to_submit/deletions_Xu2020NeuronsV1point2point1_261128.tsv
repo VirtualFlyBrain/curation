@@ -1,0 +1,11 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_jrchk7xk	WEDPN14_R (FlyEM-HB:1080886521)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrchk7je	VP3+_l2PN(t10ALT)_R (FlyEM-HB:1788676257)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrchk7jd	VP3+_l2PN(t10ALT)_R (FlyEM-HB:1883443112)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP3 t10ALT
+VFB_jrchk7xj	WEDPN14_R (FlyEM-HB:2096909882)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron
+VFB_jrchk7iv	VP1l+_lvPN_R (FlyEM-HB:2289223313)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrchjz4f	LHCENT10_R (FlyEM-HB:329225149)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
+VFB_jrchjz4e	LHCENT10_R (FlyEM-HB:329897255)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
+VFB_jrchk7iu	VP1l+_lvPN_R (FlyEM-HB:509626405)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrchk7it	VP1l+_lvPN_R (FlyEM-HB:5812996748)	is_a	FBbt_00007440	adult uniglomerular antennal lobe projection neuron	adult antennal lobe projection neuron VP1l+ lvPN 1
+VFB_jrchk7xi	WEDPN14_R (FlyEM-HB:5813062331)	is_a	FBbt_00048516	wedge projection neuron	adult WEDPN14 neuron

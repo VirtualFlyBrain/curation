@@ -1,0 +1,12 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_001000a8	KC#174-ab (FAFB:13686)	is_a	FBbt_00049838	alpha/beta surface/core Kenyon cell	alpha/beta surface Kenyon cell
+VFB_001000a8	KC#174-ab (FAFB:13686)	is_a	FBbt_00100248	alpha/beta Kenyon cell	alpha/beta surface Kenyon cell
+VFB_001000e0	KC#287-y (FAFB:205686)	is_a	FBbt_00100247	gamma Kenyon cell	gamma main Kenyon cell
+VFB_001000k1	KC#585-ab (FAFB:2764976)	is_a	FBbt_00049838	alpha/beta surface/core Kenyon cell	alpha/beta surface Kenyon cell
+VFB_001000k1	KC#585-ab (FAFB:2764976)	is_a	FBbt_00100248	alpha/beta Kenyon cell	alpha/beta surface Kenyon cell
+VFB_001000is	KC#379-y (FAFB:531058)	is_a	FBbt_00100247	gamma Kenyon cell	gamma main Kenyon cell
+VFB_001000ix	KC#555-y (FAFB:534594)	is_a	FBbt_00100247	gamma Kenyon cell	gamma main Kenyon cell
+VFB_001000iy	KC#556-y (FAFB:535010)	is_a	FBbt_00100247	gamma Kenyon cell	gamma main Kenyon cell
+VFB_001000iz	KC#380-ab (FAFB:538159)	is_a	FBbt_00049838	alpha/beta surface/core Kenyon cell	alpha/beta surface Kenyon cell
+VFB_001000iz	KC#380-ab (FAFB:538159)	is_a	FBbt_00100248	alpha/beta Kenyon cell	alpha/beta surface Kenyon cell
+VFB_001000j3	KC#559-y (FAFB:591301)	is_a	FBbt_00100247	gamma Kenyon cell	gamma main Kenyon cell
