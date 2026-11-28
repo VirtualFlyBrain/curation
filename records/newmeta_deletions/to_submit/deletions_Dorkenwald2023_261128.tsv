@@ -210,7 +210,7 @@ VFB_fw011195	FB.SMP.68 (FlyWire:720575940605648306)	is_a	FBbt_00049822	fan-shape
 VFB_fw011230	FB.SMP.108 (FlyWire:720575940620540893)	is_a	FBbt_00049822	fan-shaped body extrinsic columnar neuron	adult fan-shaped body 1 column-superior medial protocerebrum neuron
 VFB_fw011300	NO_CONS.748 (FlyWire:720575940617968286)	is_a	FBbt_00049822	fan-shaped body extrinsic columnar neuron	adult fan-shaped body 1 column-superior medial protocerebrum neuron
 VFB_fw011350	FB.SMP.77 (FlyWire:720575940613490995)	is_a	FBbt_00049822	fan-shaped body extrinsic columnar neuron	adult fan-shaped body 1 column-superior medial protocerebrum neuron
-VFB_fw011360	GNG.978 (FlyWire:720575940638622909)	is_a	FBbt_00059274	adult CNS neuron	adult subesophageal sensory interneuron|adult central brain intrinsic neuron
+VFB_fw011360	GNG.978 (FlyWire:720575940638622909)	is_a	FBbt_00059274	adult CNS neuron	adult central brain intrinsic neuron|adult subesophageal sensory interneuron
 VFB_fw011362	FB.SMP.115 (FlyWire:720575940634350291)	is_a	FBbt_00049822	fan-shaped body extrinsic columnar neuron	adult fan-shaped body 1 column-superior medial protocerebrum neuron
 VFB_fw011395	SMP.2288 (FlyWire:720575940603549868)	is_a	FBbt_00049822	fan-shaped body extrinsic columnar neuron	adult fan-shaped body 1 column-superior medial protocerebrum neuron
 VFB_fw011405	SIP.151 (FlyWire:720575940617179938)	is_a	FBbt_00059274	adult CNS neuron	CP1 dorsal hemilineage neuron|adult CB4243 neuron
@@ -465,7 +465,7 @@ VFB_fw025822	AVLP.SMP.49 (FlyWire:720575940613994134)	is_a	FBbt_00059274	adult C
 VFB_fw025840	SLP.ICL.71 (FlyWire:720575940619564709)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult clamp neuron 090
 VFB_fw025869	SLP.713 (FlyWire:720575940628943619)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw025870	SAD.76 (FlyWire:720575940637688030)	is_a	FBbt_00059274	adult CNS neuron	adult saddle neuron 101
-VFB_fw025921	SLP.1408 (FlyWire:720575940620506049)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw025921	SLP.1408 (FlyWire:720575940620506049)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw026072	PLP.SPS.27 (FlyWire:720575940617340701)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult posterior lateral protocerebrum neuron 052
 VFB_fw026105	GNG.AVLP.55 (FlyWire:720575940645173960)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw026183	SMP.1924 (FlyWire:720575940615977403)	is_a	FBbt_00059274	adult CNS neuron	adult superior medial protocerebrum neuron 167
@@ -485,20 +485,20 @@ VFB_fw026704	PVLP.AVLP.194 (FlyWire:720575940605125152)	is_a	FBbt_00059274	adult
 VFB_fw026795	GNG.1182 (FlyWire:720575940610450418)	is_a	FBbt_00059274	adult CNS neuron	adult gnathal ganglion neuron 601
 VFB_fw026798	AVLP.SIP.36 (FlyWire:720575940637371992)	is_a	FBbt_00059274	adult CNS neuron	BLAv1 medial hemilineage neuron|adult fruitless aIP-c (female) neuron
 VFB_fw026852	SMP.1579 (FlyWire:720575940624288356)	is_a	FBbt_00059274	adult CNS neuron	adult superior medial protocerebrum neuron 167
-VFB_fw026908	SLP.1397 (FlyWire:720575940622302727)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw026908	SLP.1397 (FlyWire:720575940622302727)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw026940	SIP.VES.2 (FlyWire:720575940659392129)	is_a	FBbt_00059274	adult CNS neuron	adult doublesex pC2l (female) neuron
 VFB_fw026967	SLP.844 (FlyWire:720575940624406408)	is_a	FBbt_00059274	adult CNS neuron	adult CB4141 neuron
 VFB_fw027014	SPS.429 (FlyWire:720575940612541359)	is_a	FBbt_00059274	adult CNS neuron	BAmv1 Notch OFF hemilineage neuron|adult posterior slope neuron 076
 VFB_fw027085	SLP.ICL.61 (FlyWire:720575940635874190)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult clamp neuron 090
-VFB_fw027090	SLP.1428 (FlyWire:720575940604308401)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw027090	SLP.1428 (FlyWire:720575940604308401)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw027157	SLP.1197 (FlyWire:720575940633644183)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw027168	AVLP.SIP.49 (FlyWire:720575940613226163)	is_a	FBbt_00059274	adult CNS neuron	BLAv1 medial hemilineage neuron|adult fruitless aIP-c (female) neuron
-VFB_fw027277	SLP.1157 (FlyWire:720575940626829840)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw027277	SLP.1157 (FlyWire:720575940626829840)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw027283	PLP.ICL.38 (FlyWire:720575940620330049)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult posterior lateral protocerebrum neuron 054
 VFB_fw027343	SLP.979 (FlyWire:720575940614686003)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw027557	SIP.112 (FlyWire:720575940611807919)	is_a	FBbt_00059274	adult CNS neuron	BLAv1 medial hemilineage neuron|adult fruitless aIP-c (female) neuron
 VFB_fw027653	ICL.146 (FlyWire:720575940624782579)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult clamp neuron 090
-VFB_fw027707	GNG.SLP.51 (FlyWire:720575940619684928)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw027707	GNG.SLP.51 (FlyWire:720575940619684928)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw027802	SMP.IB.62 (FlyWire:720575940626005586)	is_a	FBbt_00059274	adult CNS neuron	DALcl1 Notch OFF hemilineage neuron|adult superior medial protocerebrum neuron 018
 VFB_fw027821	SPS.IPS.96 (FlyWire:720575940613163170)	is_a	FBbt_00059274	adult CNS neuron	adult posterior slope neuron 148
 VFB_fw027940	FB.438 (FlyWire:720575940615929584)	is_a	FBbt_00007536	adult fan-shaped body layer 6 tangential neuron	adult fan-shaped body layer 6 neuron of DM6 lineage
@@ -509,7 +509,7 @@ VFB_fw028082	GNG.743 (FlyWire:720575940610669042)	is_a	FBbt_00059274	adult CNS n
 VFB_fw028099	SLP.1247 (FlyWire:720575940642526756)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw028131	SMP.1659 (FlyWire:720575940631261604)	is_a	FBbt_00059274	adult CNS neuron	adult superior medial protocerebrum neuron 167
 VFB_fw028163	GNG.SAD.29 (FlyWire:720575940615385055)	is_a	FBbt_00059274	adult CNS neuron	adult central brain intrinsic neuron
-VFB_fw028175	SLP.1169 (FlyWire:720575940621181004)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw028175	SLP.1169 (FlyWire:720575940621181004)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw028253	AL.SLP.4 (FlyWire:720575940620566808)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
 VFB_fw028267	FB.393 (FlyWire:720575940634909807)	is_a	FBbt_00007536	adult fan-shaped body layer 6 tangential neuron	adult fan-shaped body layer 6 neuron of DM6 lineage
 VFB_fw028268	FB.497 (FlyWire:720575940626658577)	is_a	FBbt_00007536	adult fan-shaped body layer 6 tangential neuron	adult fan-shaped body layer 6 neuron of DM6 lineage
@@ -523,7 +523,7 @@ VFB_fw028664	WED.109 (FlyWire:720575940624352318)	is_a	FBbt_00048516	wedge proje
 VFB_fw028778	GNG.SLP.44 (FlyWire:720575940632894690)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw028823	SPS.IPS.95 (FlyWire:720575940618532779)	is_a	FBbt_00059274	adult CNS neuron	adult posterior slope neuron 148
 VFB_fw028874	SPS.IPS.92 (FlyWire:720575940631341928)	is_a	FBbt_00059274	adult CNS neuron	adult posterior slope neuron 148
-VFB_fw028922	GNG.SLP.53 (FlyWire:720575940628384778)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw028922	GNG.SLP.53 (FlyWire:720575940628384778)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw029045	SMP.CRE.67 (FlyWire:720575940610524355)	is_a	FBbt_00059274	adult CNS neuron	DALcl2 Notch OFF hemilineage neuron|adult CB3895 neuron
 VFB_fw029065	GNG.SLP.49 (FlyWire:720575940629401163)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw029092	AVLP.2361 (FlyWire:720575940621511704)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
@@ -531,40 +531,40 @@ VFB_fw029122	AL.PLP.25 (FlyWire:720575940652941217)	is_a	FBbt_00059274	adult CNS
 VFB_fw029185	GNG.AVLP.47 (FlyWire:720575940634739886)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw003755	SMP.CRE.91 (FlyWire:720575940625157117)	is_a	FBbt_00059274	adult CNS neuron	DALcl2 Notch OFF hemilineage neuron|adult CB3895 neuron
 VFB_fw029393	SMP.1829 (FlyWire:720575940622672324)	is_a	FBbt_00059274	adult CNS neuron	adult superior medial protocerebrum neuron 167
-VFB_fw029468	SLP.1377 (FlyWire:720575940628471811)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw029468	SLP.1377 (FlyWire:720575940628471811)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw029524	IPS.677 (FlyWire:720575940632450115)	is_a	FBbt_00059274	adult CNS neuron	adult CB4068 neuron
-VFB_fw029533	SLP.718 (FlyWire:720575940625616521)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw029533	SLP.718 (FlyWire:720575940625616521)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw029701	SLP.721 (FlyWire:720575940623083046)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw029783	SLP.797 (FlyWire:720575940611667173)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
-VFB_fw029787	GNG.SLP.45 (FlyWire:720575940618691419)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw029787	GNG.SLP.45 (FlyWire:720575940618691419)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw029859	WED.AMMC.14 (FlyWire:720575940635066778)	is_a	FBbt_00059274	adult CNS neuron	adult wedge neuron 202
 VFB_fw029915	SAD.163 (FlyWire:720575940625537149)	is_a	FBbt_00059274	adult CNS neuron	adult antennal mechanosensory and motor center neuron 027
 VFB_fw029938	AL.PLP.24 (FlyWire:720575940613347793)	is_a	FBbt_00059274	adult CNS neuron	BAlc Notch OFF hemilineage neuron|adult multiglomerular antennal lobe projection neuron type 13 lPN
 VFB_fw030003	SLP.ICL.83 (FlyWire:720575940627648361)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult clamp neuron 090
 VFB_fw030120	SLP.1361 (FlyWire:720575940636653914)	is_a	FBbt_00059274	adult CNS neuron	BLAd2 ventral hemilineage neuron|adult superior lateral protocerebrum neuron 105
 VFB_fw030155	AL.SMP.19 (FlyWire:720575940630432815)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
-VFB_fw030166	SLP.675 (FlyWire:720575940629701451)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw030166	SLP.675 (FlyWire:720575940629701451)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw030174	AVLP.SLP.138 (FlyWire:720575940611357081)	is_a	FBbt_00059274	adult CNS neuron	BLAv1 medial hemilineage neuron|adult fruitless aIP-c (female) neuron
 VFB_fw030231	SAD.45 (FlyWire:720575940621552767)	is_a	FBbt_00059274	adult CNS neuron	adult antennal mechanosensory and motor center neuron 037
 VFB_fw030364	AL.SCL.2 (FlyWire:720575940617381681)	is_a	FBbt_00059274	adult CNS neuron	BAlc Notch OFF hemilineage neuron|adult multiglomerular antennal lobe projection neuron type 13 lPN
 VFB_fw030365	SLP.1085 (FlyWire:720575940636247273)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw030394	ICL.207 (FlyWire:720575940627608169)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult clamp neuron 090
-VFB_fw030415	PRW.SLP.11 (FlyWire:720575940614859893)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw030415	PRW.SLP.11 (FlyWire:720575940614859893)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw030423	SLP.1071 (FlyWire:720575940613106582)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw030452	SLP.SIP.31 (FlyWire:720575940621685230)	is_a	FBbt_00059274	adult CNS neuron	DPLl3 anterior hemilineage neuron|adult superior lateral protocerebrum neuron 169
-VFB_fw030456	GNG.SLP.47 (FlyWire:720575940621222792)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw030456	GNG.SLP.47 (FlyWire:720575940621222792)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw030464	SLP.ICL.57 (FlyWire:720575940615459326)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult CB3931 neuron
 VFB_fw030577	SIP.SLP.9 (FlyWire:720575940622609591)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw030596	GNG.590 (FlyWire:720575940641211520)	is_a	FBbt_00059274	adult CNS neuron	adult central brain intrinsic neuron
 VFB_fw030610	SLP.ICL.35 (FlyWire:720575940606819849)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult CB3906 neuron
 VFB_fw030696	PRW.SIP.1 (FlyWire:720575940617898456)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
-VFB_fw030719	SLP.931 (FlyWire:720575940615311628)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw030719	SLP.931 (FlyWire:720575940615311628)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw030729	AL.SCL.1 (FlyWire:720575940629346103)	is_a	FBbt_00059274	adult CNS neuron	BAlc Notch OFF hemilineage neuron|adult multiglomerular antennal lobe projection neuron type 13 lPN
 VFB_fw030741	SLP.ICL.93 (FlyWire:720575940622472691)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult clamp neuron 090
-VFB_fw030752	SLP.1043 (FlyWire:720575940634102639)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw030752	SLP.1043 (FlyWire:720575940634102639)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw030800	GNG.2357 (FlyWire:720575940630924591)	is_a	FBbt_00059274	adult CNS neuron	adult CB4068 neuron
 VFB_fw030923	SIP.118 (FlyWire:720575940635209884)	is_a	FBbt_00059274	adult CNS neuron	BAlc Notch OFF hemilineage neuron|adult multiglomerular antennal lobe projection neuron type 12 lPN
-VFB_fw030974	PRW.SLP.14 (FlyWire:720575940619695750)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw030974	PRW.SLP.14 (FlyWire:720575940619695750)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw031020	SAD.AMMC.11 (FlyWire:720575940640880984)	is_a	FBbt_00059274	adult CNS neuron	adult antennal mechanosensory and motor center neuron 027
 VFB_fw031047	AL.SMP.18 (FlyWire:720575940628346194)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
 VFB_fw031050	GNG.SIP.1 (FlyWire:720575940620038433)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
@@ -572,26 +572,26 @@ VFB_fw031064	SLP.460 (FlyWire:720575940624631788)	is_a	FBbt_00059274	adult CNS n
 VFB_fw031116	SLP.651 (FlyWire:720575940632603548)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw031154	AVLP.2268 (FlyWire:720575940647006516)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw031156	AVLP.715 (FlyWire:720575940631985069)	is_a	FBbt_00059274	adult CNS neuron	DALl2 lateral hemilineage neuron|adult anterior ventrolateral protocerebrum neuron 311
-VFB_fw031216	PRW.SLP.10 (FlyWire:720575940619011494)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw031216	PRW.SLP.10 (FlyWire:720575940619011494)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw031245	AL.PLP.28 (FlyWire:720575940625368976)	is_a	FBbt_00059274	adult CNS neuron	BAlc Notch OFF hemilineage neuron|adult multiglomerular antennal lobe projection neuron type 13 lPN
-VFB_fw031252	PRW.SLP.12 (FlyWire:720575940634702967)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw031252	PRW.SLP.12 (FlyWire:720575940634702967)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw031274	AL.PLP.26 (FlyWire:720575940626768656)	is_a	FBbt_00059274	adult CNS neuron	BAlc Notch OFF hemilineage neuron|adult multiglomerular antennal lobe projection neuron type 13 lPN
 VFB_fw031284	SLP.ICL.51 (FlyWire:720575940621330102)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult CB3906 neuron
 VFB_fw031286	SLP.20 (FlyWire:720575940617092569)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
 VFB_fw031290	GNG.SAD.3 (FlyWire:720575940609513841)	is_a	FBbt_00059274	adult CNS neuron	adult fruitless pSG-d neuron
 VFB_fw031351	GNG.SLP.48 (FlyWire:720575940615626018)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw031368	GNG.AVLP.53 (FlyWire:720575940630890040)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
-VFB_fw031394	GNG.777 (FlyWire:720575940622413948)	is_a	FBbt_00059274	adult CNS neuron	adult subesophageal sensory interneuron|adult central brain intrinsic neuron
-VFB_fw031408	PRW.SLP.13 (FlyWire:720575940608883780)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw031394	GNG.777 (FlyWire:720575940622413948)	is_a	FBbt_00059274	adult CNS neuron	adult central brain intrinsic neuron|adult subesophageal sensory interneuron
+VFB_fw031408	PRW.SLP.13 (FlyWire:720575940608883780)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw031470	SLP.437 (FlyWire:720575940631622225)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw031480	SLP.479 (FlyWire:720575940634186906)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw031635	SLP.22 (FlyWire:720575940626988574)	is_a	FBbt_00049661	adult lateral horn centrifugal neuron	adult LHCENT10 neuron
 VFB_fw031698	SLP.999 (FlyWire:720575940629583914)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw031790	SLP.843 (FlyWire:720575940609551826)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron
 VFB_fw031878	SLP.ICL.47 (FlyWire:720575940625687836)	is_a	FBbt_00059274	adult CNS neuron	BLAvm medial hemilineage neuron|adult CB3930 neuron
-VFB_fw031885	SLP.1055 (FlyWire:720575940625115422)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult mediodorsal antennal lobe neuron 3|adult fruitless aDT-b (female) neuron
+VFB_fw031885	SLP.1055 (FlyWire:720575940625115422)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult fruitless aDT-b (female) neuron|adult mediodorsal antennal lobe neuron 3
 VFB_fw031912	AL.SLP.5 (FlyWire:720575940625176094)	is_a	FBbt_00049786	adult uniglomerular antennal lobe projection neuron lvPN	adult antennal lobe projection neuron VP1l+ lvPN 1
-VFB_fw031961	GNG.802 (FlyWire:720575940651646966)	is_a	FBbt_00059274	adult CNS neuron	adult subesophageal sensory interneuron|adult central brain intrinsic neuron
+VFB_fw031961	GNG.802 (FlyWire:720575940651646966)	is_a	FBbt_00059274	adult CNS neuron	adult central brain intrinsic neuron|adult subesophageal sensory interneuron
 VFB_fw031982	SLP.347 (FlyWire:720575940631366061)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw032005	SLP.807 (FlyWire:720575940636608142)	is_a	FBbt_00049451	adult mAL-PN lateral horn input neuron	BAmd1 Notch OFF hemilineage neuron|adult CREa1 (female) lineage neuron
 VFB_fw032015	AL.SMP.14 (FlyWire:720575940627172100)	is_a	FBbt_00059274	adult CNS neuron	BAlc Notch OFF hemilineage neuron|adult multiglomerular antennal lobe projection neuron type 13 lPN
