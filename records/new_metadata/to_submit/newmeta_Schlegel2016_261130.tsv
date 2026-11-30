@@ -1,0 +1,10 @@
+subject_id	object	pub	relation	comment	subject_name
+VFB_00100729	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-L-Sens-B2-ACp-19 (L1EM:1706716)
+VFB_00100900	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-L-Sens-B2-ACp-01 (L1EM:15997666)
+VFB_00100901	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-L-Sens-B2-AVa-25 (PPS mechano) (L1EM:15998753)
+VFB_00100899	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-L-Sens-B2-ACp-20 (L1EM:15995929)
+VFB_00100881	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-R-Sens-B2-AVa-24 (PPS mechano) (L1EM:15532105)
+VFB_00100880	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-R-Sens-B2-ACp-18 (L1EM:15506094)
+VFB_00100883	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-R-Sens-B2-ACp-19 (L1EM:15541976)
+VFB_00100882	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-R-Sens-B2-ACp-02 (L1EM:15541944)
+VFB_00100763	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve	FlyBase:FBrf0255988	is_a	Schlegel2016 261130	AN-R-Sens-B2-AVa-25 (PPS mechano) (L1EM:3192952)

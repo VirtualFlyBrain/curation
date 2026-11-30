@@ -1,0 +1,19 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_00100729	AN-L-Sens-B2-ACp-19 (L1EM:1706716)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100729	AN-L-Sens-B2-ACp-19 (L1EM:1706716)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100900	AN-L-Sens-B2-ACp-01 (L1EM:15997666)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100900	AN-L-Sens-B2-ACp-01 (L1EM:15997666)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100901	AN-L-Sens-B2-AVa-25 (PPS mechano) (L1EM:15998753)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100901	AN-L-Sens-B2-AVa-25 (PPS mechano) (L1EM:15998753)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100899	AN-L-Sens-B2-ACp-20 (L1EM:15995929)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100899	AN-L-Sens-B2-ACp-20 (L1EM:15995929)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100881	AN-R-Sens-B2-AVa-24 (PPS mechano) (L1EM:15532105)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100881	AN-R-Sens-B2-AVa-24 (PPS mechano) (L1EM:15532105)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100880	AN-R-Sens-B2-ACp-18 (L1EM:15506094)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100880	AN-R-Sens-B2-ACp-18 (L1EM:15506094)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100883	AN-R-Sens-B2-ACp-19 (L1EM:15541976)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100883	AN-R-Sens-B2-ACp-19 (L1EM:15541976)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100882	AN-R-Sens-B2-ACp-02 (L1EM:15541944)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100882	AN-R-Sens-B2-ACp-02 (L1EM:15541944)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100763	AN-R-Sens-B2-AVa-25 (PPS mechano) (L1EM:3192952)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00100763	AN-R-Sens-B2-AVa-25 (PPS mechano) (L1EM:3192952)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve

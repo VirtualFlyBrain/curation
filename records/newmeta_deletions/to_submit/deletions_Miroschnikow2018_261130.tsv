@@ -1,0 +1,427 @@
+Individual_id	subject_name	relation	remove	remove_label	superseded_by
+VFB_00101741	MN-R-Sens-B3-?-00 (L1EM:8199012)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101741	MN-R-Sens-B3-?-00 (L1EM:8199012)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101909	MN-R-Sens-B3-VM-12 (L1EM:15672957)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101909	MN-R-Sens-B3-VM-12 (L1EM:15672957)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101921	MN-L-Sens-B2-ACp-10 (L1EM:15679577)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101921	MN-L-Sens-B2-ACp-10 (L1EM:15679577)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101729	MN-L-Sens-B3-ACp-03 (L1EM:7556564)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101729	MN-L-Sens-B3-ACp-03 (L1EM:7556564)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101731	MN-L-Sens-B1-ACpl-01 (L1EM:8055671)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101731	MN-L-Sens-B1-ACpl-01 (L1EM:8055671)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101767	MN-R-Sens-B2-ACp-18 (L1EM:10934438)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101767	MN-R-Sens-B2-ACp-18 (L1EM:10934438)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101773	AN-L-Sens-B2-ACp-21 (L1EM:11671564)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101773	AN-L-Sens-B2-ACp-21 (L1EM:11671564)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101776	MN-L-Sens-B2-ACp-07 (L1EM:11745381)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101776	MN-L-Sens-B2-ACp-07 (L1EM:11745381)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101779	MN-L-Sens-B2-ACp-16 (L1EM:12073881)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101779	MN-L-Sens-B2-ACp-16 (L1EM:12073881)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101760	MN-L-Sens-B2-AVp-01 (L1EM:9808022)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101760	MN-L-Sens-B2-AVp-01 (L1EM:9808022)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101749	MN-R-Sens-B2-AVp-02 (L1EM:8810739)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101749	MN-R-Sens-B2-AVp-02 (L1EM:8810739)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101775	MN-L-Sens-B2-ACp-15 (L1EM:11736972)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101775	MN-L-Sens-B2-ACp-15 (L1EM:11736972)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101781	MN-R-Sens-B2-ACp-14 (L1EM:12253020)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101781	MN-R-Sens-B2-ACp-14 (L1EM:12253020)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101782	MN-L-Sens-B2-ACp-06 (L1EM:12260696)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101782	MN-L-Sens-B2-ACp-06 (L1EM:12260696)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101804	AN-R-Sens-B2-ACp-10 (L1EM:15458316)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101804	AN-R-Sens-B2-ACp-10 (L1EM:15458316)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101805	AN-R-Sens-B2-ACp-22 (L1EM:15461769)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101805	AN-R-Sens-B2-ACp-22 (L1EM:15461769)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101806	AN-R-Sens-B2-AVp-06 (L1EM:15505837)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101806	AN-R-Sens-B2-AVp-06 (L1EM:15505837)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101807	AN-R-Sens-B2-ACp-20 (L1EM:15507888)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101807	AN-R-Sens-B2-ACp-20 (L1EM:15507888)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101816	AN-R-Sens-B2-?-00 (L1EM:15542199)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101816	AN-R-Sens-B2-?-00 (L1EM:15542199)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101802	AN-R-Sens-B2-VM-08 (L1EM:15445198)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101802	AN-R-Sens-B2-VM-08 (L1EM:15445198)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101803	AN-R-Sens-B2-ACp-09 (L1EM:15451084)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101803	AN-R-Sens-B2-ACp-09 (L1EM:15451084)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101812	AN-R-Sens-B2-ACp-15 (L1EM:15530882)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101812	AN-R-Sens-B2-ACp-15 (L1EM:15530882)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101811	AN-R-Sens-B2-ACp-14 (L1EM:15525858)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101811	AN-R-Sens-B2-ACp-14 (L1EM:15525858)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101810	AN-R-Sens-B2-ACp-21 (L1EM:15522777)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101810	AN-R-Sens-B2-ACp-21 (L1EM:15522777)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101801	AN-R-Sens-B2-ACp-06 (L1EM:15434200)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101801	AN-R-Sens-B2-ACp-06 (L1EM:15434200)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101800	AN-R-Sens-B2-ACp-08 (L1EM:15409328)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101800	AN-R-Sens-B2-ACp-08 (L1EM:15409328)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101799	AN-R-Sens-B2-ACp-17 (L1EM:15398807)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101799	AN-R-Sens-B2-ACp-17 (L1EM:15398807)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101809	AN-R-Sens-B2-ACp-01 (L1EM:15508735)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101809	AN-R-Sens-B2-ACp-01 (L1EM:15508735)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101808	AN-R-Sens-B2-VM-04 (L1EM:15508475)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101808	AN-R-Sens-B2-VM-04 (L1EM:15508475)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101927	MN-L-Sens-B2-ACp-14 (L1EM:15686512)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101927	MN-L-Sens-B2-ACp-14 (L1EM:15686512)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101930	MN-L-Sens-B2-ACp-09 (L1EM:15690093)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101930	MN-L-Sens-B2-ACp-09 (L1EM:15690093)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101928	MN-L-Sens-B2-ACp-20 (L1EM:15688358)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101928	MN-L-Sens-B2-ACp-20 (L1EM:15688358)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101931	MN-L-Sens-B2-VM-11 (L1EM:15690392)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101931	MN-L-Sens-B2-VM-11 (L1EM:15690392)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101955	MN-L-Sens-B2-AVp-02 (L1EM:15717426)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101955	MN-L-Sens-B2-AVp-02 (L1EM:15717426)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101929	MN-L-Sens-B2-ACp-12 (L1EM:15689373)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101929	MN-L-Sens-B2-ACp-12 (L1EM:15689373)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101932	MN-L-Sens-B2-VM-14 (L1EM:15690711)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101932	MN-L-Sens-B2-VM-14 (L1EM:15690711)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101824	MN-R-Sens-B2-ACp-02 (L1EM:15556868)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101824	MN-R-Sens-B2-ACp-02 (L1EM:15556868)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101823	MN-R-Sens-B2-ACp-11 (L1EM:15556081)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101823	MN-R-Sens-B2-ACp-11 (L1EM:15556081)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101835	AN-R-Sens-B2-ACp-13 (L1EM:15573283)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101835	AN-R-Sens-B2-ACp-13 (L1EM:15573283)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101836	AN-R-Sens-B2-ACp-16 (L1EM:15573331)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101836	AN-R-Sens-B2-ACp-16 (L1EM:15573331)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101947	MN-L-Sens-B2-ACp-04 (L1EM:15715643)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101947	MN-L-Sens-B2-ACp-04 (L1EM:15715643)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101945	MN-L-Sens-B2-VM-10 (L1EM:15714845)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101945	MN-L-Sens-B2-VM-10 (L1EM:15714845)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101948	MN-L-Sens-B2-VM-04 (L1EM:15715796)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101948	MN-L-Sens-B2-VM-04 (L1EM:15715796)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101925	MN-L-Sens-B2-ACp-21 (L1EM:15681740)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101925	MN-L-Sens-B2-ACp-21 (L1EM:15681740)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101940	MN-L-Sens-B2-VM-18 (L1EM:15713206)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101940	MN-L-Sens-B2-VM-18 (L1EM:15713206)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101939	MN-L-Sens-B2-VM-13 (L1EM:15712024)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101939	MN-L-Sens-B2-VM-13 (L1EM:15712024)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101938	MN-L-Sens-B2-VM-16 (L1EM:15711289)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101938	MN-L-Sens-B2-VM-16 (L1EM:15711289)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101937	MN-L-Sens-B2-VM-07 (L1EM:15711222)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101937	MN-L-Sens-B2-VM-07 (L1EM:15711222)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101954	MN-L-Sens-B2-VM-15 (L1EM:15717229)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101954	MN-L-Sens-B2-VM-15 (L1EM:15717229)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101935	MN-L-Sens-B2-VM-23 (L1EM:15699715)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101935	MN-L-Sens-B2-VM-23 (L1EM:15699715)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101953	MN-L-Sens-B2-ACpl-02 (Awesome MN sensory 1) (L1EM:15716934)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101953	MN-L-Sens-B2-ACpl-02 (Awesome MN sensory 1) (L1EM:15716934)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101956	MN-L-Sens-B3-ACp-05 (L1EM:15717736)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101956	MN-L-Sens-B3-ACp-05 (L1EM:15717736)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101950	MN-L-Sens-B2-ACp-13 (L1EM:15716127)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101950	MN-L-Sens-B2-ACp-13 (L1EM:15716127)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101946	MN-L-Sens-B2-VM-01 (L1EM:15715151)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101946	MN-L-Sens-B2-VM-01 (L1EM:15715151)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101949	MN-L-Sens-B2-ACp-05 (L1EM:15716094)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101949	MN-L-Sens-B2-ACp-05 (L1EM:15716094)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101952	MN-L-Sens-B2-ACp-02 (L1EM:15716701)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101952	MN-L-Sens-B2-ACp-02 (L1EM:15716701)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101908	MN-R-Sens-B3-VM-04 (L1EM:15672153)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101908	MN-R-Sens-B3-VM-04 (L1EM:15672153)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101951	MN-L-Sens-B2-ACp-03 (L1EM:15716309)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101951	MN-L-Sens-B2-ACp-03 (L1EM:15716309)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101907	MN-R-Sens-B3-VM-09 (L1EM:15671848)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101907	MN-R-Sens-B3-VM-09 (L1EM:15671848)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101906	MN-R-Sens-B1-VM-05 (L1EM:15671481)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101906	MN-R-Sens-B1-VM-05 (L1EM:15671481)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101972	MN-R-Sens-B2-ACp-03 (L1EM:15736147)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101972	MN-R-Sens-B2-ACp-03 (L1EM:15736147)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101971	MN-L-Sens-B2-VM-20 (L1EM:15730680)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101971	MN-L-Sens-B2-VM-20 (L1EM:15730680)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101941	MN-L-Sens-B2-VM-17 (L1EM:15713374)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101941	MN-L-Sens-B2-VM-17 (L1EM:15713374)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101942	MN-L-Sens-B1-VM-05 (L1EM:15714173)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101942	MN-L-Sens-B1-VM-05 (L1EM:15714173)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101943	MN-L-Sens-B1-VM-03 (L1EM:15714330)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101943	MN-L-Sens-B1-VM-03 (L1EM:15714330)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101944	MN-L-Sens-B2-ACpl-01 (Awesome MN sensory 2) (L1EM:15714639)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101944	MN-L-Sens-B2-ACpl-01 (Awesome MN sensory 2) (L1EM:15714639)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101879	MN-R-Sens-B2-VM-17 (L1EM:15620432)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101879	MN-R-Sens-B2-VM-17 (L1EM:15620432)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101880	MN-R-Sens-B2-VM-13 (L1EM:15620606)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101880	MN-R-Sens-B2-VM-13 (L1EM:15620606)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101877	MN-R-Sens-B2-VM-20 (L1EM:15618756)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101877	MN-R-Sens-B2-VM-20 (L1EM:15618756)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101878	MN-R-Sens-B2-VM-12 (L1EM:15618976)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101878	MN-R-Sens-B2-VM-12 (L1EM:15618976)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101896	MN-R-Sens-B3-ACp-03 (L1EM:15640893)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101896	MN-R-Sens-B3-ACp-03 (L1EM:15640893)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101905	MN-R-Sens-B2-AVp-01 (L1EM:15658013)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101905	MN-R-Sens-B2-AVp-01 (L1EM:15658013)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101894	MN-R-Sens-B3-VM-13 (L1EM:15640567)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101894	MN-R-Sens-B3-VM-13 (L1EM:15640567)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101895	MN-R-Sens-B3-VM-11 (L1EM:15640724)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101895	MN-R-Sens-B3-VM-11 (L1EM:15640724)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101900	MN-R-Sens-B2-ACp-01 (L1EM:15652529)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101900	MN-R-Sens-B2-ACp-01 (L1EM:15652529)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101893	MN-R-Sens-B3-AVp-02 (L1EM:15640548)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101893	MN-R-Sens-B3-AVp-02 (L1EM:15640548)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101898	MN-R-Sens-B3-ACp-06 (L1EM:15645825)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101898	MN-R-Sens-B3-ACp-06 (L1EM:15645825)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101899	MN-R-Sens-B2-ACp-22 (L1EM:15651438)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101899	MN-R-Sens-B2-ACp-22 (L1EM:15651438)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101903	MN-R-Sens-B2-VM-01 (L1EM:15653927)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101903	MN-R-Sens-B2-VM-01 (L1EM:15653927)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101904	MN-R-Sens-B2-VM-05 (L1EM:15656435)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101904	MN-R-Sens-B2-VM-05 (L1EM:15656435)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101913	MN-L-Sens-B2-ACp-11 (Olfactory Gustatory connector 2) (L1EM:15674262)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101913	MN-L-Sens-B2-ACp-11 (Olfactory Gustatory connector 2) (L1EM:15674262)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101901	MN-R-Sens-B2-ACp-19 (L1EM:15653288)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101901	MN-R-Sens-B2-ACp-19 (L1EM:15653288)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101902	MN-R-Sens-B2-ACp-07 (L1EM:15653432)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101902	MN-R-Sens-B2-ACp-07 (L1EM:15653432)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101884	MN-R-Sens-B3-VM-05 (L1EM:15637893)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101884	MN-R-Sens-B3-VM-05 (L1EM:15637893)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101883	MN-R-Sens-B2-VM-18 (L1EM:15629888)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101883	MN-R-Sens-B2-VM-18 (L1EM:15629888)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101882	MN-R-Sens-B2-VM-03 (L1EM:15629355)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101882	MN-R-Sens-B2-VM-03 (L1EM:15629355)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101881	MN-R-Sens-B2-VM-15 (L1EM:15629241)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101881	MN-R-Sens-B2-VM-15 (L1EM:15629241)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101919	MN-L-Sens-B2-VM-12 (L1EM:15678849)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101919	MN-L-Sens-B2-VM-12 (L1EM:15678849)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101897	MN-R-Sens-B3-ACp-01 (L1EM:15641926)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101897	MN-R-Sens-B3-ACp-01 (L1EM:15641926)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101933	MN-L-Sens-B2-VM-06 (L1EM:15690955)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101933	MN-L-Sens-B2-VM-06 (L1EM:15690955)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101918	MN-L-Sens-B2-VM-21 (L1EM:15678833)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101918	MN-L-Sens-B2-VM-21 (L1EM:15678833)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101923	MN-L-Sens-B2-VM-03 (L1EM:15680710)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101923	MN-L-Sens-B2-VM-03 (L1EM:15680710)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101920	MN-L-Sens-B2-VM-08 (L1EM:15679484)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101920	MN-L-Sens-B2-VM-08 (L1EM:15679484)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101917	MN-L-Sens-B2-VM-09 (L1EM:15678441)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101917	MN-L-Sens-B2-VM-09 (L1EM:15678441)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101922	MN-L-Sens-B2-ACp-19 (L1EM:15680093)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101922	MN-L-Sens-B2-ACp-19 (L1EM:15680093)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101910	MN-L-Sens-B2-ACp-22 (L1EM:15673867)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101910	MN-L-Sens-B2-ACp-22 (L1EM:15673867)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101934	MN-L-Sens-B1-VM-02 (L1EM:15698623)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101934	MN-L-Sens-B1-VM-02 (L1EM:15698623)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101912	MN-L-Sens-B2-VM-02 (L1EM:15674083)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101912	MN-L-Sens-B2-VM-02 (L1EM:15674083)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101911	MN-L-Sens-B2-ACpl-03 (L1EM:15673925)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101911	MN-L-Sens-B2-ACpl-03 (L1EM:15673925)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101914	MN-L-Sens-B2-VM-22 (L1EM:15675901)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101914	MN-L-Sens-B2-VM-22 (L1EM:15675901)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101936	MN-L-Sens-B1-VM-04 (L1EM:15700147)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101936	MN-L-Sens-B1-VM-04 (L1EM:15700147)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101916	MN-L-Sens-B2-ACp-18 (L1EM:15677323)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101916	MN-L-Sens-B2-ACp-18 (L1EM:15677323)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101915	MN-L-Sens-B2-VM-05 (L1EM:15677030)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101915	MN-L-Sens-B2-VM-05 (L1EM:15677030)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101857	MN-R-Sens-B2-ACp-15 (L1EM:15595823)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101857	MN-R-Sens-B2-ACp-15 (L1EM:15595823)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101848	MN-R-Sens-B2-ACp-12 (L1EM:15588691)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101848	MN-R-Sens-B2-ACp-12 (L1EM:15588691)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101858	MN-R-Sens-B2-ACpl-01 (Awesome MN sensory 2) (L1EM:15595950)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101858	MN-R-Sens-B2-ACpl-01 (Awesome MN sensory 2) (L1EM:15595950)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101852	AN-L-Sens-B2-ACp-07 (L1EM:15590761)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101852	AN-L-Sens-B2-ACp-07 (L1EM:15590761)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101851	MN-R-Sens-B2-ACp-21 (L1EM:15589411)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101851	MN-R-Sens-B2-ACp-21 (L1EM:15589411)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101850	MN-R-Sens-B2-ACp-06 (L1EM:15589362)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101850	MN-R-Sens-B2-ACp-06 (L1EM:15589362)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101849	MN-R-Sens-B2-ACp-20 (L1EM:15588800)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101849	MN-R-Sens-B2-ACp-20 (L1EM:15588800)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101889	MN-R-Sens-B3-ACp-02 (L1EM:15639171)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101889	MN-R-Sens-B3-ACp-02 (L1EM:15639171)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101892	MN-R-Sens-B3-AVp-03 (L1EM:15640425)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101892	MN-R-Sens-B3-AVp-03 (L1EM:15640425)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101885	MN-R-Sens-B3-VM-06 (L1EM:15638520)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101885	MN-R-Sens-B3-VM-06 (L1EM:15638520)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101890	MN-R-Sens-B3-VM-08 (L1EM:15639275)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101890	MN-R-Sens-B3-VM-08 (L1EM:15639275)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101891	MN-R-Sens-B3-VM-10 (L1EM:15639548)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101891	MN-R-Sens-B3-VM-10 (L1EM:15639548)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101888	MN-R-Sens-B3-ACp-04 (L1EM:15639020)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101888	MN-R-Sens-B3-ACp-04 (L1EM:15639020)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101872	MN-R-Sens-B2-VM-10 (L1EM:15615475)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101872	MN-R-Sens-B2-VM-10 (L1EM:15615475)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101886	MN-R-Sens-B1-VM-03 (L1EM:15638742)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101886	MN-R-Sens-B1-VM-03 (L1EM:15638742)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101887	MN-R-Sens-B3-AVp-01 (L1EM:15638968)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101887	MN-R-Sens-B3-AVp-01 (L1EM:15638968)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101870	MN-R-Sens-B2-ACp-16 (L1EM:15615081)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101870	MN-R-Sens-B2-ACp-16 (L1EM:15615081)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101875	MN-R-Sens-B2-VM-22 (L1EM:15615877)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101875	MN-R-Sens-B2-VM-22 (L1EM:15615877)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101871	MN-R-Sens-B2-VM-11 (L1EM:15615305)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101871	MN-R-Sens-B2-VM-11 (L1EM:15615305)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101869	MN-R-Sens-B2-ACp-09 (L1EM:15615042)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101869	MN-R-Sens-B2-ACp-09 (L1EM:15615042)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101873	MN-R-Sens-B2-ACp-05 (L1EM:15615589)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101873	MN-R-Sens-B2-ACp-05 (L1EM:15615589)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101864	MN-R-Sens-B2-ACp-17 (L1EM:15609885)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101864	MN-R-Sens-B2-ACp-17 (L1EM:15609885)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101876	MN-R-Sens-B2-VM-06 (L1EM:15617459)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101876	MN-R-Sens-B2-VM-06 (L1EM:15617459)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101874	MN-R-Sens-B2-ACpl-03 (L1EM:15615776)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101874	MN-R-Sens-B2-ACpl-03 (L1EM:15615776)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101868	MN-R-Sens-B2-VM-19 (L1EM:15612241)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101868	MN-R-Sens-B2-VM-19 (L1EM:15612241)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101861	MN-R-Sens-B2-VM-04 (L1EM:15606918)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101861	MN-R-Sens-B2-VM-04 (L1EM:15606918)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101862	MN-R-Sens-B2-VM-07 (L1EM:15607180)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101862	MN-R-Sens-B2-VM-07 (L1EM:15607180)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101863	MN-R-Sens-B2-?-00 (L1EM:15609427)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101863	MN-R-Sens-B2-?-00 (L1EM:15609427)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101855	MN-R-Sens-B1-VM-02 (L1EM:15594123)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101855	MN-R-Sens-B1-VM-02 (L1EM:15594123)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101865	MN-R-Sens-B2-VM-08 (L1EM:15610387)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101865	MN-R-Sens-B2-VM-08 (L1EM:15610387)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101866	MN-R-Sens-B2-VM-09 (L1EM:15611642)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101866	MN-R-Sens-B2-VM-09 (L1EM:15611642)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101867	MN-R-Sens-B2-VM-02 (L1EM:15611791)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101867	MN-R-Sens-B2-VM-02 (L1EM:15611791)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101854	AN-R-Sens-B2-VM-05 (L1EM:15594038)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101854	AN-R-Sens-B2-VM-05 (L1EM:15594038)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101853	AN-R-Sens-B2-ACp-11 (L1EM:15592696)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101853	AN-R-Sens-B2-ACp-11 (L1EM:15592696)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101856	MN-R-Sens-B2-ACp-08 (L1EM:15595607)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101856	MN-R-Sens-B2-ACp-08 (L1EM:15595607)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101813	AN-R-Sens-B2-ACp-03 (L1EM:15531033)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101813	AN-R-Sens-B2-ACp-03 (L1EM:15531033)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101814	AN-R-Sens-B2-ACp-04 (L1EM:15531916)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101814	AN-R-Sens-B2-ACp-04 (L1EM:15531916)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101815	AN-R-Sens-B2-AVp-02 (L1EM:15533421)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101815	AN-R-Sens-B2-AVp-02 (L1EM:15533421)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101860	AN-R-Sens-B2-AVp-03 (L1EM:15605657)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101860	AN-R-Sens-B2-AVp-03 (L1EM:15605657)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101648	MN-L-Sens-B3-VM-12 (L1EM:3036249)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101648	MN-L-Sens-B3-VM-12 (L1EM:3036249)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101605	AN-L-Sens-B2-AVp-01 (L1EM:1347886)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101605	AN-L-Sens-B2-AVp-01 (L1EM:1347886)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102002	AN-L-Sens-B2-AVp-03 (L1EM:15996160)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102002	AN-L-Sens-B2-AVp-03 (L1EM:15996160)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102001	AN-L-Sens-B2-VM-08 (L1EM:15995861)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102001	AN-L-Sens-B2-VM-08 (L1EM:15995861)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102004	AN-L-Sens-B2-ACp-11 (L1EM:15996518)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102004	AN-L-Sens-B2-ACp-11 (L1EM:15996518)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102003	AN-L-Sens-B2-VM-06 (L1EM:15996271)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102003	AN-L-Sens-B2-VM-06 (L1EM:15996271)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102000	AN-L-Sens-B2-ACp-22 (L1EM:15995404)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102000	AN-L-Sens-B2-ACp-22 (L1EM:15995404)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101957	MN-L-Sens-B3-ACpl-07 (L1EM:15717935)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101957	MN-L-Sens-B3-ACpl-07 (L1EM:15717935)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101973	MN-R-Sens-B1-VM-04 (L1EM:15743905)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101973	MN-R-Sens-B1-VM-04 (L1EM:15743905)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101974	MN-R-Sens-B2-ACpl-02 (Awesome MN sensory 1) (L1EM:15746421)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101974	MN-R-Sens-B2-ACpl-02 (Awesome MN sensory 1) (L1EM:15746421)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101985	MN-L-Sens-B2-ACp-08 (L1EM:15938337)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101985	MN-L-Sens-B2-ACp-08 (L1EM:15938337)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101967	MN-L-Sens-B3-VM-07 (L1EM:15725673)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101967	MN-L-Sens-B3-VM-07 (L1EM:15725673)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101966	MN-L-Sens-B3-VM-09 (L1EM:15725545)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101966	MN-L-Sens-B3-VM-09 (L1EM:15725545)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101961	MN-L-Sens-B3-VM-11 (L1EM:15724175)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101961	MN-L-Sens-B3-VM-11 (L1EM:15724175)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101960	MN-L-Sens-B3-ACp-01 (L1EM:15723727)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101960	MN-L-Sens-B3-ACp-01 (L1EM:15723727)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101984	MN-R-Sens-B3-VM-14 (L1EM:15914721)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101984	MN-R-Sens-B3-VM-14 (L1EM:15914721)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101965	MN-L-Sens-B3-VM-10 (L1EM:15725127)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101965	MN-L-Sens-B3-VM-10 (L1EM:15725127)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101964	MN-L-Sens-B3-VM-08 (L1EM:15724636)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101964	MN-L-Sens-B3-VM-08 (L1EM:15724636)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101976	MN-R-Sens-B2-VM-14 (L1EM:15762568)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101976	MN-R-Sens-B2-VM-14 (L1EM:15762568)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102016	AN-L-Sens-B2-ACp-05 (L1EM:15998469)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102016	AN-L-Sens-B2-ACp-05 (L1EM:15998469)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102091	MN-R-Sens-B3-VM-07 (L1EM:18785124)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102091	MN-R-Sens-B3-VM-07 (L1EM:18785124)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102090	MN-R-Sens-B2-VM-16 (L1EM:18679889)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102090	MN-R-Sens-B2-VM-16 (L1EM:18679889)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102013	AN-L-Sens-B2-ACp-15 (L1EM:15998261)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102013	AN-L-Sens-B2-ACp-15 (L1EM:15998261)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102007	AN-L-Sens-B2-ACp-18 (L1EM:15997692)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102007	AN-L-Sens-B2-ACp-18 (L1EM:15997692)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102008	AN-L-Sens-B2-ACp-16 (L1EM:15997807)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102008	AN-L-Sens-B2-ACp-16 (L1EM:15997807)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102015	AN-L-Sens-B2-VM-05 (L1EM:15998319)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102015	AN-L-Sens-B2-VM-05 (L1EM:15998319)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102014	AN-L-Sens-B2-ACp-10 (L1EM:15998307)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102014	AN-L-Sens-B2-ACp-10 (L1EM:15998307)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102012	AN-L-Sens-B2-ACp-08 (L1EM:15998218)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102012	AN-L-Sens-B2-ACp-08 (L1EM:15998218)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102011	AN-L-Sens-B2-ACp-13 (L1EM:15998100)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102011	AN-L-Sens-B2-ACp-13 (L1EM:15998100)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101725	AN-R-Sens-B2-AVp-01 (L1EM:7160160)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101725	AN-R-Sens-B2-AVp-01 (L1EM:7160160)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102020	AN-L-Sens-B2-AVp-02 (L1EM:15998899)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102020	AN-L-Sens-B2-AVp-02 (L1EM:15998899)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101650	MN-L-Sens-B3-VM-14 (L1EM:3050645)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101650	MN-L-Sens-B3-VM-14 (L1EM:3050645)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102087	AN-R-Sens-B2-ACp-23 (L1EM:18620885)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102087	AN-R-Sens-B2-ACp-23 (L1EM:18620885)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102092	MN-R-Sens-B2-VM-23 (L1EM:18833414)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102092	MN-R-Sens-B2-VM-23 (L1EM:18833414)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102019	AN-L-Sens-B2-ACp-12 (L1EM:15998817)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102019	AN-L-Sens-B2-ACp-12 (L1EM:15998817)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101728	AN-L-Sens-B2-ACp-03 (L1EM:7439909)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101728	AN-L-Sens-B2-ACp-03 (L1EM:7439909)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102018	AN-L-Sens-B2-ACp-04 (L1EM:15998782)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102018	AN-L-Sens-B2-ACp-04 (L1EM:15998782)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102017	AN-L-Sens-B2-ACp-09 (L1EM:15998768)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102017	AN-L-Sens-B2-ACp-09 (L1EM:15998768)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101963	MN-L-Sens-B3-VM-06 (L1EM:15724520)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101963	MN-L-Sens-B3-VM-06 (L1EM:15724520)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101962	MN-L-Sens-B3-AVp-01 (L1EM:15724385)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101962	MN-L-Sens-B3-AVp-01 (L1EM:15724385)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101958	MN-L-Sens-B3-ACp-06 (J Neuron) (L1EM:15718275)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101958	MN-L-Sens-B3-ACp-06 (J Neuron) (L1EM:15718275)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101959	MN-L-Sens-B3-AVp-02 (L1EM:15723479)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101959	MN-L-Sens-B3-AVp-02 (L1EM:15723479)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101969	MN-L-Sens-B3-VM-13 (L1EM:15728017)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101969	MN-L-Sens-B3-VM-13 (L1EM:15728017)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101970	MN-L-Sens-B3-VM-05 (L1EM:15730645)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101970	MN-L-Sens-B3-VM-05 (L1EM:15730645)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101968	MN-L-Sens-B3-VM-04 (L1EM:15727304)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101968	MN-L-Sens-B3-VM-04 (L1EM:15727304)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102088	MN-R-Sens-B2-ACp-10 (L1EM:18625446)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102088	MN-R-Sens-B2-ACp-10 (L1EM:18625446)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102093	MN-L-Sens-B2-ACp-17 (L1EM:18934019)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102093	MN-L-Sens-B2-ACp-17 (L1EM:18934019)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102010	AN-L-Sens-B2-ACp-06 (L1EM:15997983)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102010	AN-L-Sens-B2-ACp-06 (L1EM:15997983)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102009	AN-L-Sens-B2-ACp-23 (L1EM:15997929)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102009	AN-L-Sens-B2-ACp-23 (L1EM:15997929)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102096	MN-L-Sens-B2-VM-24 (L1EM:19180425)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102096	MN-L-Sens-B2-VM-24 (L1EM:19180425)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101647	MN-L-Sens-B3-AVp-03 (L1EM:3032520)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101647	MN-L-Sens-B3-AVp-03 (L1EM:3032520)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101678	AN-R-Sens-B2-ACp-12 (L1EM:3795498)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101678	AN-R-Sens-B2-ACp-12 (L1EM:3795498)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101599	AN-L-Sens-B2-ACp-02 (L1EM:1011675)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101599	AN-L-Sens-B2-ACp-02 (L1EM:1011675)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101618	AN-L-Sens-B2-AVa-24 (PPS mechano) (L1EM:1709802)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101618	AN-L-Sens-B2-AVa-24 (PPS mechano) (L1EM:1709802)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102067	AN-L-Sens-B2-VM-07 (L1EM:17608754)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102067	AN-L-Sens-B2-VM-07 (L1EM:17608754)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101668	MN-R-Sens-B2-VM-21 (L1EM:3562954)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101668	MN-R-Sens-B2-VM-21 (L1EM:3562954)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102021	AN-L-Sens-B2-VM-04 (L1EM:15998913)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102021	AN-L-Sens-B2-VM-04 (L1EM:15998913)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101698	MN-L-Sens-B2-ACp-01 (L1EM:4338596)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101698	MN-L-Sens-B2-ACp-01 (L1EM:4338596)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102030	MN-R-Sens-B2-ACp-04 (L1EM:16341399)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102030	MN-R-Sens-B2-ACp-04 (L1EM:16341399)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102031	AN-R-Sens-B2-ACp-05 (L1EM:16341507)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102031	AN-R-Sens-B2-ACp-05 (L1EM:16341507)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102032	AN-R-Sens-B2-ACp-07 (L1EM:16341966)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102032	AN-R-Sens-B2-ACp-07 (L1EM:16341966)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101657	MN-R-Sens-B3-ACp-05 (L1EM:3199456)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101657	MN-R-Sens-B3-ACp-05 (L1EM:3199456)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101658	MN-L-Sens-B2-VM-19 (L1EM:3267019)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101658	MN-L-Sens-B2-VM-19 (L1EM:3267019)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102033	AN-R-Sens-B2-VM-07 (L1EM:16362243)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102033	AN-R-Sens-B2-VM-07 (L1EM:16362243)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101652	MN-R-Sens-B2-ACp-13 (L1EM:3071301)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101652	MN-R-Sens-B2-ACp-13 (L1EM:3071301)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102028	MN-L-Sens-B3-ACp-02 (L1EM:16288872)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00102028	MN-L-Sens-B3-ACp-02 (L1EM:16288872)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101651	MN-L-Sens-B3-ACp-04 (L1EM:3054101)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101651	MN-L-Sens-B3-ACp-04 (L1EM:3054101)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101653	MN-R-Sens-B3-ACpl-07 (L1EM:3123905)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101653	MN-R-Sens-B3-ACpl-07 (L1EM:3123905)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	pharyngeal gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101619	AN-L-Sens-B2-ACp-17 (L1EM:1715990)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101619	AN-L-Sens-B2-ACp-17 (L1EM:1715990)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102006	AN-L-Sens-B2-ACp-14 (L1EM:15997645)	is_a	FBbt_00052613	larval pharyngeal gustatory receptor neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00102006	AN-L-Sens-B2-ACp-14 (L1EM:15997645)	is_a	FBbt_00047945	larval antennal-pharyngeal nerve sensory neuron	pharyngeal gustatory receptor neuron of larval antennal-pharyngeal nerve
+VFB_00101716	MN-R-Sens-B1-ACpl-01 (L1EM:5448622)	is_a	FBbt_00052616	larval external sense organ gustatory receptor neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
+VFB_00101716	MN-R-Sens-B1-ACpl-01 (L1EM:5448622)	is_a	FBbt_00048505	larval maxillary-labial nerve sensory neuron	external sense organ gustatory receptor neuron of larval maxillary-labial nerve
