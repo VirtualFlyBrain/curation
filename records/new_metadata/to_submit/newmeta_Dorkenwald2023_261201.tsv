@@ -1,0 +1,3 @@
+subject_id	object	pub	relation	comment	subject_name
+VFB_fw016836	descending neuron of the posterior brain DNp21	FlyBase:FBrf0260535	is_a	Dorkenwald2023 261201	IPS.GNG.18 (FlyWire:720575940619152856)
+VFB_fw028780	descending neuron of the posterior brain DNp21	FlyBase:FBrf0260535	is_a	Dorkenwald2023 261201	SPS.GNG.73 (FlyWire:720575940623467527)
